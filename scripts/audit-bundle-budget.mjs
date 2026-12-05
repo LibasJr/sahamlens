@@ -100,7 +100,10 @@ const CHUNKS_DIR = path.join(process.cwd(), '.next', 'static', 'chunks');
 // di /transparency serta route publik /api/transparency/forward-ledger. Build terukur 6.160 KB (+1 KB). Kepala ruang 11 KB.
 // Dinaikkan 6.172 -> 6.210 KB pada 2026-10-26 untuk halaman observabilitas internal /admin/shadow-ledger
 // (ShadowLedgerClient) dan API /api/admin/shadow-ledger. Terukur 6.201 KB (+29 KB). Kepala ruang 9 KB.
-const TOTAL_BUDGET_KB = 6_210;
+// Dinaikkan 6.210 -> 6.255 KB pada 2026-12-05 untuk integrasi Firebase Web SDK (`firebase` ^13.4.0)
+// di lib/firebase.ts dan components/FirebaseAnalytics.tsx (di-import dinamis di useEffect).
+// Terukur 6.247 KB (+37 KB dari chunk firebase/app + firebase/analytics). Kepala ruang 8 KB.
+const TOTAL_BUDGET_KB = 6_255;
 // Dinaikkan 440 -> 480 pada 2026-08-23, dan ini SATU-SATUNYA sebabnya: `xlsx` dipindah dari
 // registry npm (0.18.5, dua advisory high tanpa tambalan selamanya) ke tarball resmi SheetJS
 // 0.20.3. Chunk terbesar ikut naik 415 -> 469 KB - 0.20.3 memuat sendiri

@@ -15,6 +15,7 @@ import PageTransition from '@/components/PageTransition';
 import EnergySaver from '@/components/EnergySaver';
 import SiteFooter from '@/components/SiteFooter';
 import ScrollRestoration from '@/components/ScrollRestoration';
+import FirebaseAnalytics from '@/components/FirebaseAnalytics';
 import { AuthUserProvider } from '@/lib/hooks/useAuthUser';
 import { apiRequest } from '@/shared/http/api-client';
 
@@ -108,7 +109,10 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   const bungkus = (isi: React.ReactNode) => (
     <AuthUserProvider>
       <LanguageProvider>
-        <MotionConfig reducedMotion="user">{isi}</MotionConfig>
+        <MotionConfig reducedMotion="user">
+          {isi}
+          <FirebaseAnalytics />
+        </MotionConfig>
       </LanguageProvider>
     </AuthUserProvider>
   );
