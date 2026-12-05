@@ -391,8 +391,14 @@ function isUnknownEmitenPath(pathname: string): boolean {
   return !getEmitenSymbolSet().has(code.replace(/\.JK$/, ''));
 }
 
+const BLOCKED_PROBE_PATH = /(^|\/)\.(?!well-known(\/|$))|\.(php|bak|old|orig|save|swp|sql|sqlite|ini|pem|key)$/i;
+
 export async function proxy(req: NextRequest) {
   const pathname = req.nextUrl.pathname;
+
+  if (BLOCKED_PROBE_PATH.test(pathname)) {
+    return new NextResponse(null, { status: 404 });
+  }
 
   // Paling awal, SEBELUM decrypt/verifyAdminToken: pekerjaan kriptografi itu tidak gratis
   // dan tidak satu pun dari path di atas membutuhkannya.
