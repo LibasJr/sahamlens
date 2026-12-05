@@ -1,8 +1,14 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { NextRequest } from 'next/server';
 
-vi.mock('@/lib/idx-universe-cache', () => ({
-  getValidTickerSymbols: vi.fn(async () => new Set(['BBCA'])),
+vi.mock('@/shared/auth/jwt', () => ({
+  decrypt: vi.fn().mockResolvedValue(null),
+}));
+vi.mock('@/shared/auth/admin-token', () => ({
+  verifyAdminToken: vi.fn().mockResolvedValue(false),
+}));
+vi.mock('@/shared/middleware/rate-limiter', () => ({
+  checkRateLimitShared: vi.fn().mockResolvedValue({ allowed: true }),
 }));
 
 import { proxy } from '../proxy';
