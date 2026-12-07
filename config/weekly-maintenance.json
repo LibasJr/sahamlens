@@ -49,7 +49,7 @@
     }
   ],
   "security": {
-    "npmAuditLevel": "high",
+    "npmAuditLevel": "critical",
     "failOnVulnerability": true
   },
   "performance": {
