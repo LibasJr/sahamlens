@@ -26,7 +26,7 @@ from datetime import date
 
 from curl_cffi import requests
 
-DEFAULT_CHAIN = "chrome124,chrome120,chrome123,chrome119,safari2601,chrome136"
+DEFAULT_CHAIN = "safari2601,safari18_0,chrome136,chrome145,chrome124,chrome120,chrome123,chrome119"
 
 CANDIDATE_IMPERSONATIONS: tuple[str, ...] = tuple(
     value.strip()
@@ -54,23 +54,27 @@ def build_session(timeout: int = 30, probe_url: str | None = None) -> "requests.
     target = probe_url if probe_url is not None else PROBE_URL
     failures: list[str] = []
 
-    for name in CANDIDATE_IMPERSONATIONS:
-        try:
-            session = requests.Session(impersonate=name)
-            if target:
-                response = session.get(target, timeout=timeout, headers=dict(_PROBE_HEADERS))
-                if response.status_code == 403:
-                    failures.append(f"{name}: HTTP 403")
-                    time.sleep(1)
-                    continue
-                if response.status_code >= 500:
-                    failures.append(f"{name}: HTTP {response.status_code}")
-                    time.sleep(1)
-                    continue
-            print(f"[idx-session] fingerprint aktif: {name}", flush=True)
-            return session
-        except Exception as error:  # noqa: BLE001 - laporkan apa adanya, jangan tebak
-            failures.append(f"{name}: {type(error).__name__} {str(error)[:80]}")
+    for attempt in range(2):
+        for name in CANDIDATE_IMPERSONATIONS:
+            try:
+                session = requests.Session(impersonate=name)
+                session.headers.update(_PROBE_HEADERS)
+                if target:
+                    response = session.get(target, timeout=timeout, headers=dict(_PROBE_HEADERS))
+                    if response.status_code == 403:
+                        failures.append(f"{name}: HTTP 403")
+                        time.sleep(1)
+                        continue
+                    if response.status_code >= 500:
+                        failures.append(f"{name}: HTTP {response.status_code}")
+                        time.sleep(1)
+                        continue
+                print(f"[idx-session] fingerprint aktif: {name}", flush=True)
+                return session
+            except Exception as error:  # noqa: BLE001 - laporkan apa adanya, jangan tebak
+                failures.append(f"{name}: {type(error).__name__} {str(error)[:80]}")
+        if attempt == 0 and target:
+            time.sleep(2)
 
     raise RuntimeError(
         "Tidak ada fingerprint curl_cffi yang diterima Cloudflare IDX. Dicoba: "
