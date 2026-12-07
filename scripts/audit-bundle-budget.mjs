@@ -103,7 +103,10 @@ const CHUNKS_DIR = path.join(process.cwd(), '.next', 'static', 'chunks');
 // Dinaikkan 6.210 -> 6.255 KB pada 2026-12-05 untuk integrasi Firebase Web SDK (`firebase` ^13.4.0)
 // di lib/firebase.ts dan components/FirebaseAnalytics.tsx (di-import dinamis di useEffect).
 // Terukur 6.247 KB (+37 KB dari chunk firebase/app + firebase/analytics). Kepala ruang 8 KB.
-const TOTAL_BUDGET_KB = 6_255;
+// Dinaikkan 6.255 -> 6.270 KB pada 2026-12-07 setelah upgrade Next.js 16.5.0 (#567) + Firebase
+// (#565) tergabung di main; build gabungan terukur 6.259 KB (melebihi 6.255 KB sebesar 4 KB).
+// Kepala ruang 11 KB.
+const TOTAL_BUDGET_KB = 6_270;
 // Dinaikkan 440 -> 480 pada 2026-08-23, dan ini SATU-SATUNYA sebabnya: `xlsx` dipindah dari
 // registry npm (0.18.5, dua advisory high tanpa tambalan selamanya) ke tarball resmi SheetJS
 // 0.20.3. Chunk terbesar ikut naik 415 -> 469 KB - 0.20.3 memuat sendiri
