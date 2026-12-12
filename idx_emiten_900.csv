@@ -5,8 +5,8 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 4,ABMM,ABM Investama Tbk.,ABMM.JK,Utama
 5,ACES,Aspirasi Hidup Indonesia Tbk.,ACES.JK,Utama
 6,ACST,Acset Indonusa Tbk.,ACST.JK,Pemantauan Khusus
-7,ADES,Akasha Wira International Tbk.,ADES.JK,Utama
-8,ADHI,Adhi Karya (Persero) Tbk.,ADHI.JK,Utama
+7,ADES,Akasha Wira International TbkTbk,ADES.JK,Utama
+8,ADHI,Adhi Karya (Persero) Tbk.,ADHI.JK,Pengembangan
 9,AISA,FKS Food Sejahtera Tbk.,AISA.JK,Utama
 10,AKKU,Anugerah Kagum Karya Utama Tbk,AKKU.JK,Pengembangan
 11,AKPI,Argha Karya Prima Industry Tbk,AKPI.JK,Pengembangan
@@ -15,7 +15,7 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 14,ALDO,Alkindo Naratama Tbk.,ALDO.JK,Utama
 15,ALKA,Alakasa Industrindo Tbk,ALKA.JK,Pengembangan
 16,ALMI,Alumindo Light Metal Industry Tbk,ALMI.JK,Pengembangan
-17,ALTO,Tri Banyan Tirta Tbk.,ALTO.JK,Utama
+17,ALTO,Tri Banyan Tirta Tbk.,ALTO.JK,Pengembangan
 18,AMAG,Asuransi Multi Artha Guna Tbk.,AMAG.JK,Utama
 19,AMFG,Asahimas Flat Glass Tbk.,AMFG.JK,Pengembangan
 20,AMIN,Ateliers Mecaniques D Indonesie Tbk.,AMIN.JK,Pengembangan
@@ -23,7 +23,7 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 22,ANJT,Austindo Nusantara Jaya Tbk.,ANJT.JK,Pengembangan
 23,ANTM,ANTAM (Persero) Tbk.,ANTM.JK,Utama
 24,APEX,Apexindo Pratama Duta Tbk.,APEX.JK,Pengembangan
-25,APIC,PACIFIC STRATEGIC FINANCIAL Tbk,APIC.JK,Pengembangan
+25,APIC,PACIFIC STRATEGIC FINANCIAL Tbk,APIC.JK,Utama
 26,APII,Arita Prima Indonesia Tbk.,APII.JK,Pengembangan
 27,APLI,Asiaplast Industries Tbk.,APLI.JK,Pengembangan
 28,APLN,Agung Podomoro Land Tbk.,APLN.JK,Utama
@@ -38,7 +38,7 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 37,ASGR,Astra Graphia Tbk.,ASGR.JK,Utama
 38,ASII,Astra International Tbk.,ASII.JK,Utama
 39,ASJT,Asuransi Jasa Tania Tbk.,ASJT.JK,Pengembangan
-40,ASMI,Asuransi Maximus Graha Persada Tbk.,ASMI.JK,Utama
+40,ASMI,Asuransi Maximus Graha Persada Tbk.,ASMI.JK,Pengembangan
 41,ASRI,Alam Sutera Realty Tbk.,ASRI.JK,Utama
 42,ASRM,Asuransi Ramayana Tbk.,ASRM.JK,Pengembangan
 43,ASSA,Adi Sarana Armada Tbk.,ASSA.JK,Utama
@@ -50,17 +50,17 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 49,BALI,Bali Towerindo Sentra Tbk.,BALI.JK,Utama
 50,BAPA,Bekasi Asri Pemula Tbk.,BAPA.JK,Pengembangan
 51,BATA,Sepatu Bata Tbk.,BATA.JK,Pemantauan Khusus
-52,BAYU,Bayu Buana Tbk,BAYU.JK,Utama
+52,BAYU,Bayu Buana Tbk,BAYU.JK,Pengembangan
 53,BBCA,Bank Central Asia Tbk.,BBCA.JK,Utama
 54,BBHI,Allo Bank Indonesia Tbk.,BBHI.JK,Utama
 55,BBKP,Bank KB Indonesia Tbk.,BBKP.JK,Pengembangan
 56,BBLD,Buana Finance Tbk.,BBLD.JK,Pengembangan
-57,BBMD,Bank Mestika Dharma Tbk.,BBMD.JK,Utama
+57,BBMD,Bank Mestika Dharma Tbk.,BBMD.JK,Pengembangan
 58,BBNI,Bank Negara Indonesia (Persero) Tbk,BBNI.JK,Utama
 59,BBRI,Bank Rakyat Indonesia (Persero) Tbk,BBRI.JK,Utama
 60,BBRM,Pelayaran Nasional Bina Buana Raya Tbk,BBRM.JK,Pengembangan
 61,BBTN,Bank Tabungan Negara (Persero) Tbk,BBTN.JK,Utama
-62,BBYB,Bank Neo Commerce Tbk.,BBYB.JK,Utama
+62,BBYB,Bank Neo Commerce Tbk.,BBYB.JK,Pengembangan
 63,BCAP,MNC Kapital Indonesia Tbk.,BCAP.JK,Utama
 64,BCIC,Bank JTrust Indonesia Tbk.,BCIC.JK,Pengembangan
 65,BCIP,Bumi Citra Permai Tbk.,BCIP.JK,Pengembangan
@@ -82,9 +82,9 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 81,BKDP,Bukit Darmo Property Tbk,BKDP.JK,Pengembangan
 82,BKSL,Sentul City Tbk.,BKSL.JK,Utama
 83,BKSW,Bank QNB Indonesia Tbk.,BKSW.JK,Pengembangan
-84,BLTA,Berlian Laju Tanker Tbk,BLTA.JK,Utama
+84,BLTA,Berlian Laju Tanker Tbk,BLTA.JK,Pengembangan
 85,BLTZ,Graha Layar Prima Tbk.,BLTZ.JK,Pengembangan
-86,BMAS,Bank Kasikorn Indonesia Tbk.,BMAS.JK,Pengembangan
+86,BMAS,Bank Kasikorn Indonesia Tbk.,BMAS.JK,Utama
 87,BMRI,Bank Mandiri (Persero) Tbk.,BMRI.JK,Utama
 88,BMSR,Bintang Mitra Semestaraya Tbk,BMSR.JK,Pengembangan
 89,BMTR,Global Mediacom Tbk.,BMTR.JK,Utama
@@ -97,7 +97,7 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 96,BPFI,Woori Finance Indonesia Tbk.,BPFI.JK,Pengembangan
 97,BPII,Batavia Prosperindo Internasional Tbk.,BPII.JK,Pengembangan
 98,BRAM,Indo Kordsa Tbk.,BRAM.JK,Pengembangan
-99,BRMS,Bumi Resources Minerals Tbk.,BRMS.JK,Utama
+99,BRMS,Bumi Resources Minerals Tbk.,BRMS.JK,Pengembangan
 100,BRNA,Berlina Tbk.,BRNA.JK,Pengembangan
 101,BRPT,Barito Pacific Tbk.,BRPT.JK,Utama
 102,BSDE,Bumi Serpong Damai Tbk.,BSDE.JK,Utama
@@ -127,837 +127,819 @@ No,Kode,Nama Emiten,Kode_YFinance,Papan
 126,CMNP,Citra Marga Nusaphala Persada Tbk,CMNP.JK,Utama
 127,CMPP,AirAsia Indonesia Tbk.,CMPP.JK,Pemantauan Khusus
 128,CNKO,Exploitasi Energi Indonesia Tbk,CNKO.JK,Pemantauan Khusus
-129,COWL,Cowell Development Tbk.,COWL.JK,Pemantauan Khusus
-130,CPIN,Charoen Pokphand Indonesia Tbk,CPIN.JK,Utama
-131,CPRO,Central Proteina Prima Tbk.,CPRO.JK,Pengembangan
-132,CSAP,Catur Sentosa Adiprana Tbk.,CSAP.JK,Pengembangan
-133,CTBN,Citra Tubindo Tbk.,CTBN.JK,Pengembangan
-134,CTRA,Ciputra Development Tbk.,CTRA.JK,Utama
-135,CTTH,Citatah Tbk.,CTTH.JK,Pengembangan
-136,DART,Duta Anggada Realty Tbk.,DART.JK,Pengembangan
-137,DEFI,Danasupra Erapacific Tbk.,DEFI.JK,Pengembangan
-138,DEWA,Darma Henwa Tbk,DEWA.JK,Utama
-139,DGIK,Nusa Konstruksi Enjiniring Tbk,DGIK.JK,Pengembangan
-140,DILD,Intiland Development Tbk.,DILD.JK,Utama
-141,DKFT,Central Omega Resources Tbk.,DKFT.JK,Utama
-142,DLTA,Delta Djakarta Tbk.,DLTA.JK,Utama
-143,DMAS,Puradelta Lestari Tbk.,DMAS.JK,Utama
-144,DNAR,Bank Oke Indonesia Tbk.,DNAR.JK,Pengembangan
-145,DNET,Indoritel Makmur Internasional Tbk.,DNET.JK,Utama
-146,DOID,BUMA Internasional Grup Tbk.,DOID.JK,Pengembangan
-147,DPNS,Duta Pertiwi Nusantara Tbk.,DPNS.JK,Pengembangan
-148,DSFI,Dharma Samudera Fishing Indust,DSFI.JK,Pengembangan
-149,DSNG,Dharma Satya Nusantara Tbk.,DSNG.JK,Utama
-150,DSSA,Dian Swastatika Sentosa Tbk,DSSA.JK,Utama
-151,DUTI,Duta Pertiwi Tbk,DUTI.JK,Pengembangan
-152,DVLA,Darya-Varia Laboratoria Tbk.,DVLA.JK,Pengembangan
-153,DYAN,Dyandra Media International Tbk.,DYAN.JK,Pengembangan
-154,ECII,Electronic City Indonesia Tbk.,ECII.JK,Pengembangan
-155,EKAD,Ekadharma International Tbk.,EKAD.JK,Pengembangan
-156,ELSA,Elnusa Tbk.,ELSA.JK,Utama
-157,ELTY,Bakrieland Development Tbk.,ELTY.JK,Pengembangan
-158,EMDE,Megapolitan Developments Tbk.,EMDE.JK,Pengembangan
-159,EMTK,Elang Mahkota Teknologi Tbk.,EMTK.JK,Utama
-160,ENRG,Energi Mega Persada Tbk.,ENRG.JK,Utama
-161,EPMT,Enseval Putera Megatrading Tbk,EPMT.JK,Utama
-162,ERAA,Erajaya Swasembada Tbk.,ERAA.JK,Utama
-163,ERTX,Eratex Djaja Tbk.,ERTX.JK,Pengembangan
-164,ESSA,ESSA Industries Indonesia Tbk.,ESSA.JK,Utama
-165,ESTI,Ever Shine Tex Tbk.,ESTI.JK,Pengembangan
-166,ETWA,Eterindo Wahanatama Tbk,ETWA.JK,Pemantauan Khusus
-167,EXCL,XLSMART Telecom Sejahtera Tbk.,EXCL.JK,Utama
-168,FAST,Fast Food Indonesia Tbk.,FAST.JK,Pengembangan
-169,FASW,Fajar Surya Wisesa Tbk.,FASW.JK,Utama
-170,FISH,FKS Multi Agro Tbk.,FISH.JK,Utama
-171,FMII,Fortune Mate Indonesia Tbk,FMII.JK,Pengembangan
-172,FORU,Fortune Indonesia Tbk,FORU.JK,Pengembangan
-173,FPNI,Lotte Chemical Titan Tbk.,FPNI.JK,Pengembangan
-174,GAMA,Aksara Global Development Tbk.,GAMA.JK,Utama
-175,GDST,Gunawan Dianjaya Steel Tbk.,GDST.JK,Pengembangan
-176,GDYR,Goodyear Indonesia Tbk.,GDYR.JK,Pengembangan
-177,GEMA,Gema Grahasarana Tbk.,GEMA.JK,Pengembangan
-178,GEMS,Golden Energy Mines Tbk.,GEMS.JK,Utama
-179,GGRM,Gudang Garam Tbk.,GGRM.JK,Utama
-180,GIAA,Garuda Indonesia (Persero) Tbk,GIAA.JK,Pengembangan
-181,GJTL,Gajah Tunggal Tbk.,GJTL.JK,Utama
-182,GLOB,Globe Kita Terang Tbk.,GLOB.JK,Pemantauan Khusus
-183,GMTD,Gowa Makassar Tourism Development Tbk,GMTD.JK,Pengembangan
-184,GOLD,Visi Telekomunikasi Infrastruktur Tbk.,GOLD.JK,Pengembangan
-185,GOLL,Golden Plantation Tbk.,GOLL.JK,Pemantauan Khusus
-186,GPRA,Perdana Gapuraprima Tbk.,GPRA.JK,Pengembangan
-187,GSMF,Equity Development Investment Tbk,GSMF.JK,Pengembangan
-188,GTBO,Garda Tujuh Buana Tbk,GTBO.JK,Pemantauan Khusus
-189,GWSA,Greenwood Sejahtera Tbk.,GWSA.JK,Pengembangan
-190,GZCO,Gozco Plantations Tbk.,GZCO.JK,Utama
-191,HADE,Himalaya Energi Perkasa Tbk.,HADE.JK,Pengembangan
-192,HDFA,Radana Bhaskara Finance Tbk.,HDFA.JK,Pengembangan
-193,HERO,DFI Retail Nusantara Tbk.,HERO.JK,Utama
-194,HEXA,Hexindo Adiperkasa Tbk.,HEXA.JK,Utama
-195,HITS,Humpuss Intermoda Transportasi Tbk,HITS.JK,Pengembangan
-196,HMSP,H.M. Sampoerna Tbk.,HMSP.JK,Utama
-197,HOME,Hotel Mandarine Regency Tbk.,HOME.JK,Pengembangan
-198,HOTL,Saraswati Griya Lestari Tbk.,HOTL.JK,Pemantauan Khusus
-199,HRUM,Harum Energy Tbk.,HRUM.JK,Utama
-200,IATA,Karya Pacific Energy Tbk.,IATA.JK,Pengembangan
-201,IBFN,Intan Baru Prana Tbk.,IBFN.JK,Pemantauan Khusus
-202,IBST,Inti Bangun Sejahtera Tbk.,IBST.JK,Utama
-203,ICBP,Indofood CBP Sukses Makmur Tbk,ICBP.JK,Utama
-204,ICON,Island Concepts Indonesia Tbk.,ICON.JK,Pengembangan
-205,IGAR,Champion Pacific Indonesia Tbk,IGAR.JK,Pengembangan
-206,IIKP,Inti Agri Resources Tbk,IIKP.JK,Pengembangan
-207,IKAI,Intikeramik Alamasri Industri Tbk,IKAI.JK,Utama
-208,IKBI,Sumi Indo Kabel Tbk.,IKBI.JK,Pengembangan
-209,IMAS,Indomobil Sukses Internasional Tbk,IMAS.JK,Utama
-210,IMJS,Indomobil Multi Jasa Tbk.,IMJS.JK,Pengembangan
-211,IMPC,Impack Pratama Industri Tbk.,IMPC.JK,Utama
-212,INAF,Indofarma Tbk.,INAF.JK,Pemantauan Khusus
-213,INAI,Indal Aluminium Industry Tbk.,INAI.JK,Pengembangan
-214,INCI,Intanwijaya Internasional Tbk,INCI.JK,Pengembangan
-215,INCO,Vale Indonesia Tbk.,INCO.JK,Utama
-216,INDF,Indofood Sukses Makmur Tbk.,INDF.JK,Utama
-217,INDR,Indo-Rama Synthetics Tbk.,INDR.JK,Pengembangan
-218,INDS,Indospring Tbk.,INDS.JK,Pengembangan
-219,INDX,Tanah Laut Tbk,INDX.JK,Pengembangan
-220,INDY,Indika Energy Tbk.,INDY.JK,Utama
-221,INKP,Indah Kiat Pulp & Paper Tbk.,INKP.JK,Utama
-222,INPC,Bank Artha Graha Internasional Tbk,INPC.JK,Utama
-223,INPP,Indonesian Paradise Property Tbk,INPP.JK,Pengembangan
-224,INRU,Toba Pulp Lestari Tbk.,INRU.JK,Pengembangan
-225,INTA,Intraco Penta Tbk.,INTA.JK,Pemantauan Khusus
-226,INTD,Inter Delta Tbk,INTD.JK,Pengembangan
-227,INTP,Indocement Tunggal Prakarsa Tbk,INTP.JK,Utama
-228,IPOL,Indopoly Swakarsa Industry Tbk,IPOL.JK,Pengembangan
-229,ISAT,Indosat Tbk.,ISAT.JK,Utama
-230,ISSP,Steel Pipe Industry of Indonesia Tbk,ISSP.JK,Utama
-231,ITMA,Sumber Energi Andalan Tbk.,ITMA.JK,Pengembangan
-232,ITMG,Indo Tambangraya Megah Tbk.,ITMG.JK,Utama
-233,JAWA,Jaya Agra Wattie Tbk.,JAWA.JK,Pengembangan
-234,JECC,Jembo Cable Company Tbk.,JECC.JK,Pengembangan
-235,JIHD,Jakarta International Hotels & Development Tbk,JIHD.JK,Utama
-236,JKON,Jaya Konstruksi Manggala Pratama Tbk,JKON.JK,Utama
-237,JPFA,Japfa Comfeed Indonesia Tbk.,JPFA.JK,Utama
-238,JRPT,Jaya Real Property Tbk.,JRPT.JK,Utama
-239,JSMR,Jasa Marga (Persero) Tbk.,JSMR.JK,Utama
-240,JSPT,Jakarta Setiabudi Internasional Tbk,JSPT.JK,Utama
-241,JTPE,Jasuindo Tiga Perkasa Tbk.,JTPE.JK,Utama
-242,KAEF,Kimia Farma (Persero) Tbk.,KAEF.JK,Pengembangan
-243,KARW,Meratus Jasa Prima Tbk.,KARW.JK,Pemantauan Khusus
-244,KBLI,KMI Wire & Cable Tbk.,KBLI.JK,Utama
-245,KBLM,Kabelindo Murni Tbk.,KBLM.JK,Pengembangan
-246,KBLV,First Media Tbk.,KBLV.JK,Pengembangan
-247,KBRI,Kertas Basuki Rachmat Indonesia Tbk,KBRI.JK,Pemantauan Khusus
-248,KDSI,Kedawung Setia Industrial Tbk.,KDSI.JK,Pengembangan
-249,KIAS,Keramika Indonesia Assosiasi Tbk,KIAS.JK,Pengembangan
-250,KICI,Kedaung Indah Can Tbk,KICI.JK,Pengembangan
-251,KIJA,Kawasan Industri Jababeka Tbk.,KIJA.JK,Utama
-252,KKGI,Resource Alam Indonesia Tbk.,KKGI.JK,Utama
-253,KLBF,Kalbe Farma Tbk.,KLBF.JK,Utama
-254,KOBX,Kobexindo Tractors Tbk.,KOBX.JK,Pengembangan
-255,KOIN,Kokoh Inti Arebama Tbk,KOIN.JK,Pemantauan Khusus
-256,KONI,Perdana Bangun Pusaka Tbk,KONI.JK,Pengembangan
-257,KOPI,Mitra Energi Persada Tbk.,KOPI.JK,Pengembangan
-258,KPIG,MNC Tourism Indonesia Tbk.,KPIG.JK,Utama
-259,KRAS,Krakatau Steel (Persero) Tbk.,KRAS.JK,Pengembangan
-260,KREN,Quantum Clovera Investama Tbk.,KREN.JK,Utama
-261,LAPD,Leyand International Tbk.,LAPD.JK,Pengembangan
-262,LCGP,Eureka Prima Jakarta Tbk.,LCGP.JK,Pengembangan
-263,LEAD,Logindo Samudramakmur Tbk.,LEAD.JK,Pengembangan
-264,LINK,Link Net Tbk.,LINK.JK,Pengembangan
-265,LION,Lion Metal Works Tbk.,LION.JK,Pengembangan
-266,LMAS,Limas Indonesia Makmur Tbk,LMAS.JK,Pemantauan Khusus
-267,LMPI,Langgeng Makmur Industri Tbk.,LMPI.JK,Pengembangan
-268,LMSH,Lionmesh Prima Tbk.,LMSH.JK,Pengembangan
-269,LPCK,Lippo Cikarang Tbk,LPCK.JK,Utama
-270,LPGI,Lippo General Insurance Tbk.,LPGI.JK,Pengembangan
-271,LPIN,Multi Prima Sejahtera Tbk,LPIN.JK,Pengembangan
-272,LPKR,Lippo Karawaci Tbk.,LPKR.JK,Utama
-273,LPLI,Star Pacific Tbk,LPLI.JK,Pengembangan
-274,LPPF,MDS Retailing Tbk.,LPPF.JK,Utama
-275,LPPS,Lenox Pasifik Investama Tbk.,LPPS.JK,Pengembangan
-276,LRNA,Eka Sari Lorena Transport Tbk.,LRNA.JK,Pengembangan
-277,LSIP,PP London Sumatra Indonesia Tbk,LSIP.JK,Utama
-278,LTLS,Lautan Luas Tbk.,LTLS.JK,Utama
-279,MAGP,Multi Agro Gemilang Plantation Tbk,MAGP.JK,Pengembangan
-280,MAIN,Malindo Feedmill Tbk.,MAIN.JK,Utama
-281,MAPI,Mitra Adiperkasa Tbk.,MAPI.JK,Utama
-282,MAYA,Bank Mayapada Internasional Tbk,MAYA.JK,Utama
-283,MBAP,Mitrabara Adiperdana Tbk.,MBAP.JK,Pengembangan
-284,MBSS,Mitrabahtera Segara Sejati Tbk,MBSS.JK,Utama
-285,MBTO,Martina Berto Tbk.,MBTO.JK,Pengembangan
-286,MCOR,Bank China Construction Bank Indonesia Tbk,MCOR.JK,Utama
-287,MDIA,Intermedia Capital Tbk.,MDIA.JK,Pengembangan
-288,MDKA,Merdeka Copper Gold Tbk.,MDKA.JK,Utama
-289,MDLN,Modernland Realty Tbk.,MDLN.JK,Pengembangan
-290,MDRN,Modern Internasional Tbk.,MDRN.JK,Pemantauan Khusus
-291,MEDC,Medco Energi Internasional Tbk,MEDC.JK,Utama
-292,MEGA,Bank Mega Tbk.,MEGA.JK,Utama
-293,MERK,Merck Tbk.,MERK.JK,Utama
-294,META,Nusantara Infrastructure Tbk.,META.JK,Pengembangan
-295,MFMI,Multifiling Mitra Indonesia Tbk,MFMI.JK,Pengembangan
-296,MGNA,Magna Investama Mandiri Tbk.,MGNA.JK,Pengembangan
-297,MICE,Multi Indocitra Tbk.,MICE.JK,Pengembangan
-298,MIDI,Midi Utama Indonesia Tbk.,MIDI.JK,Utama
-299,MIKA,Mitra Keluarga Karyasehat Tbk.,MIKA.JK,Utama
-300,MIRA,Mitra International Resources Tbk,MIRA.JK,Pengembangan
-301,MITI,Mitra Investindo Tbk.,MITI.JK,Pengembangan
-302,MKPI,Metropolitan Kentjana Tbk.,MKPI.JK,Pengembangan
-303,MLBI,Multi Bintang Indonesia Tbk.,MLBI.JK,Utama
-304,MLIA,Mulia Industrindo Tbk,MLIA.JK,Utama
-305,MLPL,Multipolar Tbk.,MLPL.JK,Utama
-306,MLPT,Multipolar Technology Tbk.,MLPT.JK,Pengembangan
-307,MMLP,Mega Manunggal Property Tbk.,MMLP.JK,Pengembangan
-308,MNCN,Media Nusantara Citra Tbk.,MNCN.JK,Utama
-309,MPMX,Mitra Pinasthika Mustika Tbk.,MPMX.JK,Utama
-310,MPPA,Matahari Putra Prima Tbk.,MPPA.JK,Pemantauan Khusus
-311,MRAT,Mustika Ratu Tbk.,MRAT.JK,Pengembangan
-312,MREI,Maskapai Reasuransi Indonesia Tbk,MREI.JK,Pengembangan
-313,MSKY,MNC Sky Vision Tbk.,MSKY.JK,Pengembangan
-314,MTDL,Metrodata Electronics Tbk.,MTDL.JK,Utama
-315,MTFN,Capitalinc Investment Tbk.,MTFN.JK,Pemantauan Khusus
-316,MTLA,Metropolitan Land Tbk.,MTLA.JK,Utama
-317,MTSM,Metro Realty Tbk.,MTSM.JK,Pengembangan
-318,MYOH,Samindo Resources Tbk.,MYOH.JK,Pengembangan
-319,MYOR,Mayora Indah Tbk.,MYOR.JK,Utama
-320,MYTX,Asia Pacific Investama Tbk.,MYTX.JK,Pemantauan Khusus
-321,NELY,Pelayaran Nelly Dwi Putri Tbk.,NELY.JK,Pengembangan
-322,NIKL,Pelat Timah Nusantara Tbk.,NIKL.JK,Pengembangan
-323,NIRO,City Retail Developments Tbk.,NIRO.JK,Pengembangan
-324,NISP,Bank OCBC NISP Tbk.,NISP.JK,Utama
-325,NOBU,Bank Nationalnobu Tbk.,NOBU.JK,Utama
-326,NRCA,Nusa Raya Cipta Tbk.,NRCA.JK,Pengembangan
-327,OCAP,Onix Capital Tbk.,OCAP.JK,Pemantauan Khusus
-328,OKAS,Ancora Indonesia Resources Tbk,OKAS.JK,Pengembangan
-329,OMRE,Indonesia Prima Property Tbk,OMRE.JK,Pengembangan
-330,PADI,Minna Padi Investama Sekuritas Tbk,PADI.JK,Utama
-331,PALM,Provident Investasi Bersama Tbk,PALM.JK,Utama
-332,PANR,Panorama Sentrawisata Tbk.,PANR.JK,Pengembangan
-333,PANS,Panin Sekuritas Tbk.,PANS.JK,Utama
-334,PBRX,Pan Brothers Tbk.,PBRX.JK,Utama
-335,PDES,Destinasi Tirta Nusantara Tbk,PDES.JK,Pengembangan
-336,PEGE,Panca Global Kapital Tbk.,PEGE.JK,Pengembangan
-337,PGAS,Perusahaan Gas Negara (Persero) Tbk,PGAS.JK,Utama
-338,PGLI,Pembangunan Graha Lestari Indah Tbk,PGLI.JK,Pengembangan
-339,PICO,Pelangi Indah Canindo Tbk,PICO.JK,Pengembangan
-340,PJAA,Pembangunan Jaya Ancol Tbk.,PJAA.JK,Pengembangan
-341,PKPK,Paragon Karya Perkasa Tbk.,PKPK.JK,Pengembangan
-342,PLAS,Polaris Investama Tbk,PLAS.JK,Pengembangan
-343,PLIN,Plaza Indonesia Realty Tbk.,PLIN.JK,Utama
-344,PNBN,Bank Pan Indonesia Tbk,PNBN.JK,Utama
-345,PNBS,Bank Panin Dubai Syariah Tbk.,PNBS.JK,Pengembangan
-346,PNIN,Paninvest Tbk.,PNIN.JK,Utama
-347,PNLF,Panin Financial Tbk.,PNLF.JK,Utama
-348,PSAB,J Resources Asia Pasifik Tbk.,PSAB.JK,Pengembangan
-349,PSDN,Prasidha Aneka Niaga Tbk,PSDN.JK,Pengembangan
-350,PSKT,Red Planet Indonesia Tbk.,PSKT.JK,Pengembangan
-351,PTBA,Bukit Asam (Persero) Tbk.,PTBA.JK,Utama
-352,PTIS,Indo Straits Tbk.,PTIS.JK,Pengembangan
-353,PTPP,PP (Persero) Tbk.,PTPP.JK,Utama
-354,PTRO,Petrosea Tbk.,PTRO.JK,Utama
-355,PTSN,Sat Nusapersada Tbk,PTSN.JK,Pengembangan
-356,PTSP,Pioneerindo Gourmet International Tbk,PTSP.JK,Pengembangan
-357,PUDP,Pudjiadi Prestige Tbk.,PUDP.JK,Pengembangan
-358,PWON,Pakuwon Jati Tbk.,PWON.JK,Utama
-359,PYFA,Pyridam Farma Tbk,PYFA.JK,Pengembangan
-360,RAJA,Rukun Raharja Tbk.,RAJA.JK,Utama
-361,RALS,Ramayana Lestari Sentosa Tbk.,RALS.JK,Utama
-362,RANC,Supra Boga Lestari Tbk.,RANC.JK,Pengembangan
-363,RBMS,Ristia Bintang Mahkotasejati Tbk,RBMS.JK,Pengembangan
-364,RDTX,Roda Vivatex Tbk,RDTX.JK,Pengembangan
-365,RELI,Reliance Sekuritas Indonesia Tbk,RELI.JK,Pengembangan
-366,RICY,Ricky Putra Globalindo Tbk,RICY.JK,Pengembangan
-367,RIGS,Rig Tenders Indonesia Tbk.,RIGS.JK,Pengembangan
-368,RIMO,Rimo International Lestari Tbk,RIMO.JK,Pengembangan
-369,RODA,Pikko Land Development Tbk.,RODA.JK,Pengembangan
-370,ROTI,Nippon Indosari Corpindo Tbk.,ROTI.JK,Pengembangan
-371,RUIS,Radiant Utama Interinsco Tbk.,RUIS.JK,Pengembangan
-372,SAFE,Steady Safe Tbk,SAFE.JK,Pengembangan
-373,SAME,Sarana Meditama Metropolitan Tbk,SAME.JK,Utama
-374,SCCO,Supreme Cable Manufacturing & Commerce Tbk,SCCO.JK,Pengembangan
-375,SCMA,Surya Citra Media Tbk.,SCMA.JK,Utama
-376,SCPI,Organon Pharma Indonesia Tbk.,SCPI.JK,Pengembangan
-377,SDMU,Sidomulyo Selaras Tbk.,SDMU.JK,Pengembangan
-378,SDPC,Millennium Pharmacon International Tbk,SDPC.JK,Pengembangan
-379,SDRA,Bank Woori Saudara Indonesia 1906 Tbk,SDRA.JK,Pengembangan
-380,SGRO,Prime Agri Resources Tbk.,SGRO.JK,Utama
-381,SHID,Hotel Sahid Jaya International,SHID.JK,Pengembangan
-382,SIDO,Industri Jamu Dan Farmasi Sido Muncul Tbk,SIDO.JK,Utama
-383,SILO,Siloam International Hospitals Tbk.,SILO.JK,Utama
-384,SIMA,Siwani Makmur Tbk,SIMA.JK,Pemantauan Khusus
-385,SIMP,Salim Ivomas Pratama Tbk.,SIMP.JK,Utama
-386,SIPD,Sreeya Sewu Indonesia Tbk.,SIPD.JK,Pengembangan
-387,SKBM,Sekar Bumi Tbk.,SKBM.JK,Pengembangan
-388,SKLT,Sekar Laut Tbk.,SKLT.JK,Pengembangan
-389,SKYB,Northcliff Citranusa Indonesia Tbk.,SKYB.JK,Pengembangan
-390,SMAR,Sinar Mas Agro Resources and Technology Tbk,SMAR.JK,Utama
-391,SMBR,Semen Baturaja (Persero) Tbk.,SMBR.JK,Utama
-392,SMCB,Solusi Bangun Indonesia Tbk.,SMCB.JK,Utama
-393,SMDM,Suryamas Dutamakmur Tbk.,SMDM.JK,Pengembangan
-394,SMDR,Samudera Indonesia  Tbk.,SMDR.JK,Utama
-395,SMGR,Semen Indonesia (Persero) Tbk.,SMGR.JK,Utama
-396,SMMA,Sinarmas Multiartha Tbk.,SMMA.JK,Pengembangan
-397,SMMT,Golden Eagle Energy Tbk.,SMMT.JK,Pengembangan
-398,SMRA,Summarecon Agung Tbk.,SMRA.JK,Utama
-399,SMRU,SMR Utama Tbk.,SMRU.JK,Pemantauan Khusus
-400,SMSM,Selamat Sempurna Tbk.,SMSM.JK,Utama
-401,SOCI,Soechi Lines Tbk.,SOCI.JK,Pengembangan
-402,SONA,Sona Topas Tourism Industry Tbk,SONA.JK,Pengembangan
-403,SPMA,Suparma Tbk.,SPMA.JK,Pengembangan
-404,SQMI,Wilton Makmur Indonesia Tbk.,SQMI.JK,Pengembangan
-405,SRAJ,Sejahteraraya Anugrahjaya Tbk.,SRAJ.JK,Pengembangan
-406,SRIL,Sri Rejeki Isman Tbk.,SRIL.JK,Pemantauan Khusus
-407,SRSN,Indo Acidatama Tbk,SRSN.JK,Pengembangan
-408,SRTG,Saratoga Investama Sedaya Tbk.,SRTG.JK,Utama
-409,SSIA,Surya Semesta Internusa Tbk.,SSIA.JK,Utama
-410,SSMS,Sawit Sumbermas Sarana Tbk.,SSMS.JK,Utama
-411,SSTM,Sunson Textile Manufacture Tbk,SSTM.JK,Pengembangan
-412,STAR,Calculus Global Ventures Tbk.,STAR.JK,Pengembangan
-413,STTP,Siantar Top Tbk.,STTP.JK,Pengembangan
-414,SUGI,Sugih Energy Tbk.,SUGI.JK,Pengembangan
-415,SULI,SLJ Global Tbk.,SULI.JK,Pengembangan
-416,SUPR,Solusi Tunas Pratama Tbk.,SUPR.JK,Pengembangan
-417,TALF,Tunas Alfin Tbk.,TALF.JK,Pengembangan
-418,TARA,Agung Semesta Sejahtera Tbk.,TARA.JK,Utama
-419,TAXI,Express Transindo Utama Tbk.,TAXI.JK,Utama
-420,TBIG,Tower Bersama Infrastructure Tbk,TBIG.JK,Utama
-421,TBLA,Tunas Baru Lampung Tbk.,TBLA.JK,Utama
-422,TBMS,Tembaga Mulia Semanan Tbk.,TBMS.JK,Pengembangan
-423,TCID,Mandom Indonesia Tbk.,TCID.JK,Pengembangan
-424,TELE,Omni Inovasi Indonesia Tbk.,TELE.JK,Pemantauan Khusus
-425,TFCO,Tifico Fiber Indonesia Tbk.,TFCO.JK,Pengembangan
-426,TGKA,Tigaraksa Satria Tbk.,TGKA.JK,Pengembangan
-427,TIFA,KDB Tifa Finance Tbk.,TIFA.JK,Pengembangan
-428,TINS,TIMAH (Persero) Tbk.,TINS.JK,Utama
-429,TIRA,Tira Austenite Tbk,TIRA.JK,Pengembangan
-430,TIRT,Tirta Mahakam Resources Tbk,TIRT.JK,Pemantauan Khusus
-431,TKIM,Pabrik Kertas Tjiwi Kimia Tbk.,TKIM.JK,Utama
-432,TLKM,Telkom Indonesia (Persero) Tbk,TLKM.JK,Utama
-433,TMAS,Temas Tbk.,TMAS.JK,Utama
-434,TMPO,Tempo Intimedia Tbk.,TMPO.JK,Pengembangan
-435,TOBA,TBS Energi Utama Tbk.,TOBA.JK,Utama
-436,TOTL,Total Bangun Persada Tbk.,TOTL.JK,Utama
-437,TOTO,Surya Toto Indonesia Tbk.,TOTO.JK,Utama
-438,TOWR,Sarana Menara Nusantara Tbk.,TOWR.JK,Utama
-439,TPIA,Chandra Asri Pacific Tbk.,TPIA.JK,Utama
-440,TPMA,Trans Power Marine Tbk.,TPMA.JK,Utama
-441,TRAM,Trada Alam Minera Tbk.,TRAM.JK,Pengembangan
-442,TRIL,Triwira Insanlestari Tbk.,TRIL.JK,Pengembangan
-443,TRIM,Trimegah Sekuritas Indonesia Tbk,TRIM.JK,Utama
-444,TRIO,Trikomsel Oke Tbk.,TRIO.JK,Pemantauan Khusus
-445,TRIS,Trisula International Tbk.,TRIS.JK,Pengembangan
-446,TRST,Trias Sentosa Tbk.,TRST.JK,Pengembangan
-447,TRUS,Trust Finance Indonesia Tbk,TRUS.JK,Pengembangan
-448,TSPC,Tempo Scan Pacific Tbk.,TSPC.JK,Utama
-449,ULTJ,Ultrajaya Milk Industry & Trading Company Tbk,ULTJ.JK,Utama
-450,UNIC,Unggul Indah Cahaya Tbk.,UNIC.JK,Utama
-451,UNIT,Nusantara Inti Corpora Tbk,UNIT.JK,Pengembangan
-452,UNSP,Bakrie Sumatera Plantations Tbk,UNSP.JK,Pengembangan
-453,UNTR,United Tractors Tbk.,UNTR.JK,Utama
-454,UNVR,Unilever Indonesia Tbk.,UNVR.JK,Utama
-455,VICO,Victoria Investama Tbk.,VICO.JK,Utama
-456,VINS,Victoria Insurance Tbk.,VINS.JK,Pengembangan
-457,VIVA,Visi Media Asia Tbk.,VIVA.JK,Pengembangan
-458,VOKS,Voksel Electric Tbk.,VOKS.JK,Pengembangan
-459,VRNA,Mizuho Leasing Indonesia Tbk.,VRNA.JK,Pengembangan
-460,WAPO,Wahana Pronatural Tbk.,WAPO.JK,Pengembangan
-461,WEHA,WEHA Transportasi Indonesia Tbk,WEHA.JK,Pengembangan
-462,WICO,Wicaksana Overseas International Tbk,WICO.JK,Pemantauan Khusus
-463,WIIM,Wismilak Inti Makmur Tbk.,WIIM.JK,Utama
-464,WIKA,Wijaya Karya (Persero) Tbk.,WIKA.JK,Pengembangan
-465,WINS,Wintermar Offshore Marine Tbk.,WINS.JK,Utama
-466,WOMF,Wahana Ottomitra Multiartha Tbk,WOMF.JK,Pengembangan
-467,WSKT,Waskita Karya (Persero) Tbk.,WSKT.JK,Utama
-468,WTON,Wijaya Karya Beton Tbk.,WTON.JK,Utama
-469,YPAS,Yanaprima Hastapersada Tbk,YPAS.JK,Pengembangan
-470,YULE,Yulie Sekuritas Indonesia Tbk.,YULE.JK,Pengembangan
-471,ZBRA,Dosni Roha Indonesia Tbk.,ZBRA.JK,Pemantauan Khusus
-472,SHIP,Sillo Maritime Perdana Tbk.,SHIP.JK,Utama
-473,CASA,Capital Financial Indonesia Tbk,CASA.JK,Pengembangan
-474,DAYA,Duta Intidaya Tbk.,DAYA.JK,Pengembangan
-475,DPUM,Dua Putra Utama Makmur Tbk.,DPUM.JK,Pengembangan
-476,IDPR,Indonesia Pondasi Raya Tbk.,IDPR.JK,Pengembangan
-477,JGLE,Graha Andrasentra Propertindo Tbk.,JGLE.JK,Pengembangan
-478,KINO,Kino Indonesia Tbk.,KINO.JK,Pengembangan
-479,MARI,Mahaka Radio Integra Tbk.,MARI.JK,Pemantauan Khusus
-480,MKNT,Mitra Komunikasi Nusantara Tbk,MKNT.JK,Pemantauan Khusus
-481,MTRA,Mitra Pemuda Tbk.,MTRA.JK,Pemantauan Khusus
-482,OASA,Maharaksa Biru Energi Tbk.,OASA.JK,Pengembangan
-483,POWR,Cikarang Listrindo Tbk.,POWR.JK,Utama
-484,INCF,Indo Komoditi Korpora Tbk.,INCF.JK,Pengembangan
-485,WSBP,Waskita Beton Precast Tbk.,WSBP.JK,Pemantauan Khusus
-486,PBSA,Paramita Bangun Sarana Tbk.,PBSA.JK,Pengembangan
-487,PRDA,Prodia Widyahusada Tbk.,PRDA.JK,Utama
-488,BOGA,Apollo Global Interactive Tbk.,BOGA.JK,Pengembangan
-489,BRIS,Bank Syariah Indonesia (Persero) Tbk,BRIS.JK,Utama
-490,PORT,Nusantara Pelabuhan Handal Tbk,PORT.JK,Utama
-491,CARS,Industri dan Perdagangan Bintraco Dharma Tbk,CARS.JK,Utama
-492,MINA,Sanurhasta Mitra Tbk.,MINA.JK,Pengembangan
-493,CLEO,Sariguna Primatirta Tbk.,CLEO.JK,Utama
-494,TAMU,Pelayaran Tamarin Samudra Tbk.,TAMU.JK,Pengembangan
-495,CSIS,Cahayasakti Investindo Sukses Tbk,CSIS.JK,Pengembangan
-496,TGRA,Terregra Asia Energy Tbk.,TGRA.JK,Pemantauan Khusus
-497,FIRE,Alfa Energi Investama Tbk.,FIRE.JK,Pengembangan
-498,TOPS,Totalindo Eka Persada Tbk.,TOPS.JK,Pemantauan Khusus
-499,KMTR,Kirana Megatara Tbk.,KMTR.JK,Pengembangan
-500,ARMY,Armidian Karyatama Tbk.,ARMY.JK,Pengembangan
-501,MAPB,MAP Boga Adiperkasa Tbk.,MAPB.JK,Pengembangan
-502,WOOD,Integra Indocabinet Tbk.,WOOD.JK,Utama
-503,HRTA,Hartadinata Abadi Tbk.,HRTA.JK,Utama
-504,MABA,Marga Abhinaya Abadi Tbk.,MABA.JK,Pemantauan Khusus
-505,HOKI,Buyung Poetra Sembada Tbk.,HOKI.JK,Pengembangan
-506,MPOW,Megapower Makmur Tbk.,MPOW.JK,Pengembangan
-507,MARK,Mark Dynamics Indonesia Tbk.,MARK.JK,Utama
-508,NASA,Andalan Perkasa Abadi Tbk.,NASA.JK,Pengembangan
-509,MDKI,Emdeki Utama Tbk.,MDKI.JK,Pengembangan
-510,BELL,Trisula Textile Industries Tbk,BELL.JK,Pengembangan
-511,KIOS,Kioson Komersial Indonesia Tbk,KIOS.JK,Pengembangan
-512,GMFI,Garuda Maintenance Facility Aero Asia Tbk.,GMFI.JK,Pengembangan
-513,MTWI,Malacca Trust Wuwungan Insurance Tbk.,MTWI.JK,Pengembangan
-514,ZINC,Kapuas Prima Coal Tbk.,ZINC.JK,Pemantauan Khusus
-515,MCAS,M Cash Integrasi Tbk.,MCAS.JK,Pengembangan
-516,PPRE,PP Presisi Tbk.,PPRE.JK,Pengembangan
-517,WEGE,Wijaya Karya Bangunan Gedung Tbk.,WEGE.JK,Pengembangan
-518,PSSI,IMC Pelita Logistik Tbk.,PSSI.JK,Utama
-519,MORA,Ekamas Mora Republik Tbk.,MORA.JK,Utama
-520,DWGL,Dwi Guna Laksana Tbk.,DWGL.JK,Pengembangan
-521,PBID,Panca Budi Idaman Tbk.,PBID.JK,Utama
-522,JMAS,Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk,JMAS.JK,Pengembangan
-523,CAMP,Campina Ice Cream Industry Tbk,CAMP.JK,Pengembangan
-524,IPCM,Jasa Armada Indonesia Tbk.,IPCM.JK,Utama
-525,PCAR,Prima Cakrawala Abadi Tbk.,PCAR.JK,Pengembangan
-526,LCKM,LCK Global Kedaton Tbk.,LCKM.JK,Pengembangan
-527,BOSS,Borneo Olah Sarana Sukses Tbk.,BOSS.JK,Pemantauan Khusus
-528,HELI,Jaya Trishindo Tbk.,HELI.JK,Pengembangan
-529,JSKY,Sky Energy Indonesia Tbk.,JSKY.JK,Pemantauan Khusus
-530,INPS,Indah Prakasa Sentosa Tbk.,INPS.JK,Pemantauan Khusus
-531,GHON,Gihon Telekomunikasi Indonesia Tbk,GHON.JK,Pengembangan
-532,TDPM,Tianrong Chemicals Industry Tbk,TDPM.JK,Pemantauan Khusus
-533,DFAM,Dafam Property Indonesia Tbk.,DFAM.JK,Pengembangan
-534,NICK,Charnic Capital Tbk.,NICK.JK,Pengembangan
-535,BTPS,Bank BTPN Syariah Tbk.,BTPS.JK,Utama
-536,SPTO,Surya Pertiwi Tbk.,SPTO.JK,Utama
-537,PRIM,Royal Prima Tbk.,PRIM.JK,Pengembangan
-538,HEAL,Medikaloka Hermina Tbk.,HEAL.JK,Utama
-539,TRUK,Guna Timur Raya Tbk.,TRUK.JK,Pengembangan
-540,PZZA,Sarimelati Kencana Tbk.,PZZA.JK,Pengembangan
-541,TUGU,Asuransi Tugu Pratama Indonesia Tbk,TUGU.JK,Utama
-542,MSIN,MNC Digital Entertainment Tbk.,MSIN.JK,Utama
-543,SWAT,Sriwahana Adityakarta Tbk.,SWAT.JK,Pengembangan
-544,TNCA,Trimuda Nuansa Citra Tbk.,TNCA.JK,Pengembangan
-545,MAPA,Map Aktif Adiperkasa Tbk.,MAPA.JK,Utama
-546,TCPI,Transcoal Pacific Tbk.,TCPI.JK,Pengembangan
-547,IPCC,Indonesia Kendaraan Terminal Tbk.,IPCC.JK,Utama
-548,RISE,Jaya Sukses Makmur Sentosa Tbk,RISE.JK,Pengembangan
-549,BPTR,Batavia Prosperindo Trans Tbk.,BPTR.JK,Pengembangan
-550,POLL,Pollux Properties Indonesia Tbk.,POLL.JK,Pengembangan
-551,NFCX,NFC Indonesia Tbk.,NFCX.JK,Pengembangan
-552,MGRO,Mahkota Group Tbk.,MGRO.JK,Pengembangan
-553,NUSA,Sinergi Megah Internusa Tbk.,NUSA.JK,Pengembangan
-554,FILM,MD Entertainment Tbk.,FILM.JK,Utama
-555,ANDI,Andira Agro Tbk.,ANDI.JK,Pengembangan
-556,LAND,Trimitra Propertindo Tbk.,LAND.JK,Pengembangan
-557,MOLI,Madusari Murni Indah Tbk.,MOLI.JK,Pengembangan
-558,PANI,Pantai Indah Kapuk Dua Tbk.,PANI.JK,Utama
-559,DIGI,Arkadia Digital Media Tbk.,DIGI.JK,Pemantauan Khusus
-560,CITY,Natura City Developments Tbk.,CITY.JK,Pengembangan
-561,SAPX,Satria Antaran Prima Tbk.,SAPX.JK,Pengembangan
-562,SURE,Super Energy Tbk.,SURE.JK,Pengembangan
-563,HKMU,HK Metals Utama Tbk.,HKMU.JK,Pemantauan Khusus
-564,MPRO,Maha Properti Indonesia Tbk.,MPRO.JK,Pengembangan
-565,DUCK,Jaya Bersama Indo Tbk.,DUCK.JK,Pengembangan
-566,GOOD,Garudafood Putra Putri Jaya Tbk.,GOOD.JK,Utama
-567,SKRN,Superkrane Mitra Utama Tbk.,SKRN.JK,Utama
-568,YELO,Yelooo Integra Datanet Tbk.,YELO.JK,Pengembangan
-569,CAKK,Cahayaputra Asa Keramik Tbk.,CAKK.JK,Pengembangan
-570,SATU,Kota Satu Properti Tbk.,SATU.JK,Pengembangan
-571,SOSS,ALSOK Indonesia Services Tbk.,SOSS.JK,Pengembangan
-572,DEAL,Dewata Freightinternational Tbk.,DEAL.JK,Pemantauan Khusus
-573,POLA,Pool Advista Finance Tbk.,POLA.JK,Pengembangan
-574,DIVA,Distribusi Voucher Nusantara Tbk,DIVA.JK,Pengembangan
-575,LUCK,Sentral Mitra Informatika Tbk.,LUCK.JK,Pengembangan
-576,URBN,Urban Jakarta Propertindo Tbk.,URBN.JK,Pengembangan
-577,SOTS,Satria Mega Kencana Tbk.,SOTS.JK,Pengembangan
-578,ZONE,Mega Perintis Tbk.,ZONE.JK,Pengembangan
-579,PEHA,Phapros Tbk.,PEHA.JK,Pengembangan
-580,FOOD,Sentra Food Indonesia Tbk.,FOOD.JK,Pemantauan Khusus
-581,BEEF,Estika Tata Tiara Tbk.,BEEF.JK,Pengembangan
-582,POLI,Pollux Hotels Group Tbk.,POLI.JK,Pengembangan
-583,CLAY,Citra Putra Realty Tbk.,CLAY.JK,Pengembangan
-584,NATO,Olympus Strategic Indonesia Tbk,NATO.JK,Pengembangan
-585,JAYA,Armada Berjaya Trans Tbk.,JAYA.JK,Pengembangan
-586,COCO,Wahana Interfood Nusantara Tbk,COCO.JK,Pengembangan
-587,MTPS,Meta Epsi Tbk.,MTPS.JK,Pemantauan Khusus
-588,CPRI,Capri Nusa Satu Properti Tbk.,CPRI.JK,Pengembangan
-589,HRME,Menteng Heritage Realty Tbk.,HRME.JK,Pengembangan
-590,POSA,Bliss Properti Indonesia Tbk.,POSA.JK,Pemantauan Khusus
-591,JAST,Jasnita Telekomindo Tbk.,JAST.JK,Pengembangan
-592,FITT,Hotel Fitra International Tbk.,FITT.JK,Pengembangan
-593,BOLA,Bali Bintang Sejahtera Tbk.,BOLA.JK,Utama
-594,CCSI,Communication Cable Systems Indonesia Tbk.,CCSI.JK,Pengembangan
-595,SFAN,Surya Fajar Capital Tbk.,SFAN.JK,Pengembangan
-596,POLU,Golden Flower Tbk.,POLU.JK,Pengembangan
-597,KJEN,Krida Jaringan Nusantara Tbk.,KJEN.JK,Pengembangan
-598,KAYU,Darmi Bersaudara Tbk.,KAYU.JK,Pemantauan Khusus
-599,ITIC,Indonesian Tobacco Tbk.,ITIC.JK,Pengembangan
-600,PAMG,Bima Sakti Pertiwi Tbk.,PAMG.JK,Pengembangan
-601,IPTV,MNC Vision Networks Tbk.,IPTV.JK,Utama
-602,BLUE,Berkah Prima Perkasa Tbk.,BLUE.JK,Pengembangan
-603,ENVY,Envy Technologies Indonesia Tbk,ENVY.JK,Pemantauan Khusus
-604,EAST,Eastparc Hotel Tbk.,EAST.JK,Pengembangan
-605,LIFE,MSIG Life Insurance Indonesia Tbk.,LIFE.JK,Pengembangan
-606,FUJI,Fuji Finance Indonesia Tbk.,FUJI.JK,Pengembangan
-607,KOTA,DMS Propertindo Tbk.,KOTA.JK,Utama
-608,INOV,Inocycle Technology Group Tbk.,INOV.JK,Pengembangan
-609,ARKA,Arkha Jayanti Persada Tbk.,ARKA.JK,Pengembangan
-610,SMKL,Satyamitra Kemas Lestari Tbk.,SMKL.JK,Pengembangan
-611,HDIT,Hensel Davest Indonesia Tbk.,HDIT.JK,Utama
-612,KEEN,Kencana Energi Lestari Tbk.,KEEN.JK,Utama
-613,BAPI,Bhakti Agung Propertindo Tbk.,BAPI.JK,Pengembangan
-614,TFAS,Telefast Indonesia Tbk.,TFAS.JK,Pengembangan
-615,GGRP,Gunung Raja Paksi Tbk.,GGRP.JK,Pengembangan
-616,OPMS,Optima Prima Metal Sinergi Tbk,OPMS.JK,Pengembangan
-617,NZIA,Nusantara Almazia Tbk.,NZIA.JK,Pengembangan
-618,SLIS,Gaya Abadi Sempurna Tbk.,SLIS.JK,Pengembangan
-619,PURE,Trinitan Metals and Minerals Tbk,PURE.JK,Pemantauan Khusus
-620,IRRA,Itama Ranoraya Tbk.,IRRA.JK,Pengembangan
-621,DMMX,Digital Mediatama Maxima Tbk.,DMMX.JK,Pengembangan
-622,SINI,Singaraja Putra Tbk.,SINI.JK,Pengembangan
-623,WOWS,Ginting Jaya Energi Tbk.,WOWS.JK,Pengembangan
-624,ESIP,Sinergi Inti Plastindo Tbk.,ESIP.JK,Pengembangan
-625,TEBE,Dana Brata Luhur Tbk.,TEBE.JK,Utama
-626,KEJU,Mulia Boga Raya Tbk.,KEJU.JK,Utama
-627,PSGO,Palma Serasih Tbk.,PSGO.JK,Utama
-628,AGAR,Asia Sejahtera Mina Tbk.,AGAR.JK,Pengembangan
-629,IFSH,Ifishdeco Tbk.,IFSH.JK,Pengembangan
-630,REAL,Repower Asia Indonesia Tbk.,REAL.JK,Pengembangan
-631,IFII,Indonesia Fibreboard Industry Tbk,IFII.JK,Pengembangan
-632,PMJS,Putra Mandiri Jembar Tbk.,PMJS.JK,Pengembangan
-633,UCID,Uni-Charm Indonesia Tbk.,UCID.JK,Utama
-634,GLVA,Galva Technologies Tbk.,GLVA.JK,Utama
-635,PGJO,Bahtera Bumi Raya Tbk.,PGJO.JK,Akselerasi
-636,AMAR,Bank Amar Indonesia Tbk.,AMAR.JK,Utama
-637,CSRA,Cisadane Sawit Raya Tbk.,CSRA.JK,Pengembangan
-638,INDO,Royalindo Investa Wijaya Tbk.,INDO.JK,Pengembangan
-639,AMOR,Ashmore Asset Management Indonesia Tbk.,AMOR.JK,Pengembangan
-640,TRIN,Perintis Triniti Properti Tbk.,TRIN.JK,Pengembangan
-641,DMND,Diamond Food Indonesia Tbk.,DMND.JK,Utama
-642,PURA,Putra Rajawali Kencana Tbk.,PURA.JK,Pengembangan
-643,PTPW,Pratama Widya Tbk.,PTPW.JK,Pengembangan
-644,TAMA,Lancartama Sejati Tbk.,TAMA.JK,Pemantauan Khusus
-645,IKAN,Era Mandiri Cemerlang Tbk.,IKAN.JK,Pengembangan
-646,SAMF,Saraswanti Anugerah Makmur Tbk,SAMF.JK,Utama
-647,SBAT,Sejahtera Bintang Abadi Textile Tbk.,SBAT.JK,Pemantauan Khusus
-648,KBAG,Karya Bersama Anugerah Tbk.,KBAG.JK,Pengembangan
-649,CBMF,Cahaya Bintang Medan Tbk.,CBMF.JK,Pengembangan
-650,RONY,Aracord Nusantara Group Tbk.,RONY.JK,Pengembangan
-651,CSMI,Cipta Selera Murni Tbk.,CSMI.JK,Pengembangan
-652,BBSS,Bumi Benowo Sukses Sejahtera Tbk,BBSS.JK,Pengembangan
-653,BHAT,Bhakti Multi Artha Tbk.,BHAT.JK,Pengembangan
-654,CASH,Cashlez Worldwide Indonesia Tbk.,CASH.JK,Pemantauan Khusus
-655,TECH,Indosterling Technomedia Tbk.,TECH.JK,Pengembangan
-656,EPAC,Megalestari Epack Sentosaraya Tbk.,EPAC.JK,Pengembangan
-657,UANG,Pakuan Tbk.,UANG.JK,Pengembangan
-658,PGUN,Pradiksi Gunatama Tbk.,PGUN.JK,Pengembangan
-659,SOFA,Solusi Environment Asia Tbk.,SOFA.JK,Akselerasi
-660,PPGL,Prima Globalindo Logistik Tbk.,PPGL.JK,Akselerasi
-661,TOYS,Sunindo Adipersada Tbk.,TOYS.JK,Pemantauan Khusus
-662,SGER,Sumber Global Energy Tbk.,SGER.JK,Utama
-663,TRJA,Transkon Jaya Tbk.,TRJA.JK,Pengembangan
-664,PNGO,AEP Pinago Plantations Tbk.,PNGO.JK,Utama
-665,SCNP,Selaras Citra Nusantara Perkasa Tbk,SCNP.JK,Pengembangan
-666,BBSI,Krom Bank Indonesia Tbk.,BBSI.JK,Utama
-667,KMDS,Kurniamitra Duta Sentosa Tbk.,KMDS.JK,Pengembangan
-668,PURI,Puri Global Sukses Tbk.,PURI.JK,Pengembangan
-669,SOHO,Soho Global Health Tbk.,SOHO.JK,Pengembangan
-670,HOMI,Grand House Mulia Tbk.,HOMI.JK,Pengembangan
-671,ROCK,Rockfields Properti Indonesia Tbk.,ROCK.JK,Pengembangan
-672,ENZO,Morenzo Abadi Perkasa Tbk.,ENZO.JK,Pengembangan
-673,PLAN,Planet Properindo Jaya Tbk.,PLAN.JK,Akselerasi
-674,PTDU,Djasa Ubersakti Tbk.,PTDU.JK,Pemantauan Khusus
-675,ATAP,Trimitra Prawara Goldland Tbk.,ATAP.JK,Pengembangan
-676,VICI,Victoria Care Indonesia Tbk.,VICI.JK,Utama
-677,PMMP,Panca Mitra Multiperdana Tbk.,PMMP.JK,Pemantauan Khusus
-678,BANK,Bank Aladin Syariah Tbk.,BANK.JK,Pengembangan
-679,WMUU,Widodo Makmur Unggas Tbk.,WMUU.JK,Pengembangan
-680,EDGE,Indointernet Tbk.,EDGE.JK,Pengembangan
-681,UNIQ,Ulima Nitra Tbk.,UNIQ.JK,Pengembangan
-682,BEBS,Berkah Beton Sadaya Tbk.,BEBS.JK,Pengembangan
-683,SNLK,Sunter Lakeside Hotel Tbk.,SNLK.JK,Pengembangan
-684,ZYRX,Zyrexindo Mandiri Buana Tbk.,ZYRX.JK,Pengembangan
-685,LFLO,Imago Mulia Persada Tbk.,LFLO.JK,Akselerasi
-686,FIMP,Fimperkasa Utama Tbk.,FIMP.JK,Akselerasi
-687,TAPG,Triputra Agro Persada Tbk.,TAPG.JK,Utama
-688,NPGF,Nusa Palapa Gemilang Tbk.,NPGF.JK,Pengembangan
-689,LUCY,Lima Dua Lima Tiga Tbk.,LUCY.JK,Akselerasi
-690,ADCP,Adhi Commuter Properti Tbk.,ADCP.JK,Pengembangan
-691,HOPE,Harapan Duta Pertiwi Tbk.,HOPE.JK,Pengembangan
-692,MGLV,NexAI Digital Infrastruktur Tbk,MGLV.JK,Akselerasi
-693,TRUE,Triniti Dinamik Tbk.,TRUE.JK,Pengembangan
-694,LABA,Green Power Group Tbk.,LABA.JK,Pengembangan
-695,ARCI,Archi Indonesia Tbk.,ARCI.JK,Pengembangan
-696,IPAC,Era Graharealty Tbk.,IPAC.JK,Akselerasi
-697,MASB,Bank Multiarta Sentosa Tbk.,MASB.JK,Utama
-698,BMHS,Bundamedik Tbk.,BMHS.JK,Utama
-699,FLMC,Falmaco Nonwoven Industri Tbk.,FLMC.JK,Akselerasi
-700,NICL,PAM Mineral Tbk.,NICL.JK,Pengembangan
-701,UVCR,Trimegah Karya Pratama Tbk.,UVCR.JK,Pengembangan
-702,BUKA,Bukalapak.com Tbk.,BUKA.JK,Ekonomi Baru
-703,HAIS,Hasnur Internasional Shipping Tbk,HAIS.JK,Pengembangan
-704,OILS,Indo Oil Perkasa Tbk.,OILS.JK,Pengembangan
-705,GPSO,Geoprima Solusi Tbk.,GPSO.JK,Pengembangan
-706,MCOL,Prima Andalan Mandiri Tbk.,MCOL.JK,Utama
-707,RSGK,Kedoya Adyaraya Tbk.,RSGK.JK,Pengembangan
-708,RUNS,Global Sukses Solusi Tbk.,RUNS.JK,Akselerasi
-709,SBMA,Surya Biru Murni Acetylene Tbk,SBMA.JK,Pengembangan
-710,CMNT,Cemindo Gemilang Tbk.,CMNT.JK,Pengembangan
-711,GTSI,GTS Internasional Tbk.,GTSI.JK,Pengembangan
-712,IDEA,Idea Indonesia Akademi Tbk.,IDEA.JK,Akselerasi
-713,KUAS,Ace Oldfields Tbk.,KUAS.JK,Pengembangan
-714,BOBA,Formosa Ingredient Factory Tbk,BOBA.JK,Pengembangan
-715,MTEL,Dayamitra Telekomunikasi Tbk.,MTEL.JK,Utama
-716,DEPO,Caturkarda Depo Bangunan Tbk.,DEPO.JK,Pengembangan
-717,BINO,Perma Plasindo Tbk.,BINO.JK,Pengembangan
-718,CMRY,Cisarua Mountain Dairy Tbk.,CMRY.JK,Utama
-719,WGSH,Wira Global Solusi Tbk.,WGSH.JK,Akselerasi
-720,TAYS,Jaya Swarasa Agung Tbk.,TAYS.JK,Pengembangan
-721,ADMR,Alamtri Minerals Indonesia Tbk,ADMR.JK,Utama
-722,SEMA,Semacom Integrated Tbk.,SEMA.JK,Pengembangan
-723,ASLC,Autopedia Sukses Lestari Tbk.,ASLC.JK,Pengembangan
-724,NETV,MDTV Media Technologies Tbk.,NETV.JK,Pengembangan
-725,BAUT,Mitra Angkasa Sejahtera Tbk.,BAUT.JK,Pengembangan
-726,ENAK,Champ Resto Indonesia Tbk.,ENAK.JK,Pengembangan
-727,NTBK,Nusatama Berkah Tbk.,NTBK.JK,Pengembangan
-728,SMKM,Sumber Mas Konstruksi Tbk.,SMKM.JK,Akselerasi
-729,STAA,Sumber Tani Agung Resources Tbk,STAA.JK,Utama
-730,NANO,Nanotech Indonesia Global Tbk.,NANO.JK,Akselerasi
-731,BIKE,Bhineka Inovasi Ketahanan Energi Tbk,BIKE.JK,Pengembangan
-732,WIRG,WIR ASIA Tbk.,WIRG.JK,Pengembangan
-733,SICO,Sigma Energy Compressindo Tbk.,SICO.JK,Pengembangan
-734,GOTO,GoTo Gojek Tokopedia Tbk.,GOTO.JK,Pengembangan
-735,TLDN,Teladan Prima Agro Tbk.,TLDN.JK,Utama
-736,MTMH,Murni Sadar Tbk.,MTMH.JK,Utama
-737,WINR,Winner Nusantara Jaya Tbk.,WINR.JK,Utama
-738,IBOS,Indo Boga Sukses Tbk.,IBOS.JK,Akselerasi
-739,OLIV,Atlas Nexus Group Tbk.,OLIV.JK,Akselerasi
-740,ASHA,Cilacap Samudera Fishing Industry Tbk,ASHA.JK,Pengembangan
-741,SWID,Saraswanti Indoland Development Tbk,SWID.JK,Pengembangan
-742,TRGU,Cerestar Indonesia Tbk.,TRGU.JK,Utama
-743,ARKO,Arkora Hydro Tbk.,ARKO.JK,Pengembangan
-744,CHEM,Chemstar Indonesia Tbk.,CHEM.JK,Pengembangan
-745,DEWI,Dewi Shri Farmindo Tbk.,DEWI.JK,Pengembangan
-746,AXIO,Tera Data Indonusa Tbk.,AXIO.JK,Pengembangan
-747,KRYA,Bangun Karya Perkasa Jaya Tbk.,KRYA.JK,Pengembangan
-748,HATM,Habco Trans Maritima Tbk.,HATM.JK,Utama
-749,RCCC,Utama Radar Cahaya Tbk.,RCCC.JK,Akselerasi
-750,GULA,Aman Agrindo Tbk.,GULA.JK,Pengembangan
-751,JARR,Jhonlin Agro Raya Tbk.,JARR.JK,Utama
-752,AMMS,Agung Menjangan Mas Tbk.,AMMS.JK,Akselerasi
-753,RAFI,Sari Kreasi Boga Tbk.,RAFI.JK,Pengembangan
-754,KKES,Kusuma Kemindo Sentosa Tbk.,KKES.JK,Pengembangan
-755,ELPI,Pelayaran Nasional Ekalya Purnamasari Tbk,ELPI.JK,Utama
-756,EURO,Estee Gold Feet Tbk.,EURO.JK,Akselerasi
-757,KLIN,Klinko Karya Imaji Tbk.,KLIN.JK,Akselerasi
-758,TOOL,Rohartindo Nusantara Luas Tbk.,TOOL.JK,Pengembangan
-759,BUAH,Segar Kumala Indonesia Tbk.,BUAH.JK,Pengembangan
-760,CRAB,Toba Surimi Industries Tbk.,CRAB.JK,Pengembangan
-761,MEDS,Hetzer Medical Indonesia Tbk.,MEDS.JK,Pengembangan
-762,COAL,Black Diamond Resources Tbk.,COAL.JK,Pemantauan Khusus
-763,PRAY,Famon Awal Bros Sedaya Tbk.,PRAY.JK,Utama
-764,CBUT,Citra Borneo Utama Tbk.,CBUT.JK,Utama
-765,BELI,Global Digital Niaga Tbk.,BELI.JK,Pengembangan
-766,MKTR,Menthobi Karyatama Raya Tbk.,MKTR.JK,Utama
-767,OMED,Jayamas Medica Industri Tbk.,OMED.JK,Utama
-768,BSBK,Wulandari Bangun Laksana Tbk.,BSBK.JK,Pengembangan
-769,PDPP,Primadaya Plastisindo Tbk.,PDPP.JK,Pengembangan
-770,KDTN,Puri Sentul Permai Tbk.,KDTN.JK,Pengembangan
-771,ZATA,Bersama Zatta Jaya Tbk.,ZATA.JK,Pengembangan
-772,NINE,Techno9 Indonesia Tbk.,NINE.JK,Akselerasi
-773,MMIX,Multi Medika Internasional Tbk,MMIX.JK,Pengembangan
-774,PADA,Personel Alih Daya Tbk.,PADA.JK,Pengembangan
-775,ISAP,Isra Presisi Indonesia Tbk.,ISAP.JK,Akselerasi
-776,VTNY,Venteny Fortuna International Tbk,VTNY.JK,Pengembangan
-777,SOUL,Mitra Tirta Buwana Tbk.,SOUL.JK,Akselerasi
-778,ELIT,Data Sinergitama Jaya Tbk.,ELIT.JK,Pengembangan
-779,BEER,Jobubu Jarum Minahasa Tbk.,BEER.JK,Pengembangan
-780,CBPE,Citra Buana Prasida Tbk.,CBPE.JK,Pengembangan
-781,SUNI,Sunindo Pratama Tbk.,SUNI.JK,Utama
-782,CBRE,Cakra Buana Resources Energi Tbk,CBRE.JK,Pengembangan
-783,WINE,Hatten Bali Tbk.,WINE.JK,Pengembangan
-784,BMBL,Lavender Bina Cendikia Tbk.,BMBL.JK,Akselerasi
-785,PEVE,Penta Valent Tbk.,PEVE.JK,Pengembangan
-786,LAJU,Jasa Berdikari Logistics Tbk.,LAJU.JK,Pengembangan
-787,FWCT,Wijaya Cahaya Timber Tbk.,FWCT.JK,Pengembangan
-788,NAYZ,Hassana Boga Sejahtera Tbk.,NAYZ.JK,Akselerasi
-789,IRSX,Folago Global Nusantara Tbk.,IRSX.JK,Pengembangan
-790,PACK,Abadi Nusantara Hijau Investama Tbk,PACK.JK,Akselerasi
-791,VAST,Vastland Indonesia Tbk.,VAST.JK,Pengembangan
-792,CHIP,Pelita Teknologi Global Tbk.,CHIP.JK,Akselerasi
-793,HALO,Haloni Jane Tbk.,HALO.JK,Pengembangan
-794,KING,Hoffmen Cleanindo Tbk.,KING.JK,Akselerasi
-795,PGEO,Pertamina Geothermal Energy Tbk,PGEO.JK,Utama
-796,FUTR,Futura Energi Global Tbk.,FUTR.JK,Pengembangan
-797,HILL,Hillcon Tbk.,HILL.JK,Pemantauan Khusus
-798,BDKR,Berdikari Pondasi Perkasa Tbk.,BDKR.JK,Utama
-799,PTMP,Mitra Pack Tbk.,PTMP.JK,Pengembangan
-800,SAGE,Saptausaha Gemilangindah Tbk.,SAGE.JK,Pengembangan
-801,TRON,Teknologi Karya Digital Nusa Tbk.,TRON.JK,Pengembangan
-802,CUAN,Petrindo Jaya Kreasi Tbk.,CUAN.JK,Utama
-803,NSSS,Nusantara Sawit Sejahtera Tbk.,NSSS.JK,Pengembangan
-804,GTRA,Grahaprima Suksesmandiri Tbk.,GTRA.JK,Pengembangan
-805,HAJJ,Arsy Buana Travelindo Tbk.,HAJJ.JK,Akselerasi
-806,JATI,Informasi Teknologi Indonesia Tbk.,JATI.JK,Pengembangan
-807,TYRE,King Tire Indonesia Tbk.,TYRE.JK,Pengembangan
-808,MPXL,MPX Logistics International Tbk,MPXL.JK,Pengembangan
-809,SMIL,Sarana Mitra Luas Tbk.,SMIL.JK,Utama
-810,KLAS,Pelayaran Kurnia Lautan Semesta Tbk,KLAS.JK,Pengembangan
-811,MAXI,Maxindo Karya Anugerah Tbk.,MAXI.JK,Pengembangan
-812,VKTR,VKTR Teknologi Mobilitas Tbk.,VKTR.JK,Pengembangan
-813,RELF,Graha Mitra Asia Tbk.,RELF.JK,Akselerasi
-814,AMMN,Amman Mineral Internasional Tbk.,AMMN.JK,Utama
-815,CRSN,Carsurin Tbk.,CRSN.JK,Pengembangan
-816,GRPM,Graha Prima Mentari Tbk.,GRPM.JK,Akselerasi
-817,WIDI,Widiant Jaya Krenindo Tbk.,WIDI.JK,Akselerasi
-818,TGUK,Platinum Wahab Nusantara Tbk.,TGUK.JK,Pemantauan Khusus
-819,INET,Sinergi Inti Andalan Prima Tbk,INET.JK,Pengembangan
-820,MAHA,Mandiri Herindo Adiperkasa Tbk,MAHA.JK,Utama
-821,RMKO,Royaltama Mulia Kontraktorindo Tbk.,RMKO.JK,Pengembangan
-822,CNMA,Nusantara Sejahtera Raya Tbk.,CNMA.JK,Pengembangan
-823,FOLK,Multi Garam Utama Tbk.,FOLK.JK,Pengembangan
-824,HBAT,Minahasa Membangun Hebat Tbk.,HBAT.JK,Akselerasi
-825,GRIA,Ingria Pratama Capitalindo Tbk,GRIA.JK,Pengembangan
-826,PPRI,Paperocks Indonesia Tbk.,PPRI.JK,Pengembangan
-827,ERAL,Sinar Eka Selaras Tbk.,ERAL.JK,Utama
-828,CYBR,ITSEC Asia Tbk.,CYBR.JK,Pengembangan
-829,MUTU,Mutuagung Lestari Tbk.,MUTU.JK,Pengembangan
-830,LMAX,Lupromax Pelumas Indonesia Tbk,LMAX.JK,Akselerasi
-831,HUMI,Humpuss Maritim Internasional Tbk,HUMI.JK,Pengembangan
-832,MSIE,Multisarana Intan Eduka Tbk.,MSIE.JK,Akselerasi
-833,RSCH,Charlie Hospital Semarang Tbk.,RSCH.JK,Pengembangan
-834,BABY,Multitrend Indo Tbk.,BABY.JK,Pengembangan
-835,AEGS,Anugerah Spareparts Sejahtera Tbk.,AEGS.JK,Akselerasi
-836,IOTF,Sumber Sinergi Makmur Tbk.,IOTF.JK,Pengembangan
-837,KOCI,Kokoh Exa Nusantara Tbk.,KOCI.JK,Pengembangan
-838,PTPS,Pulau Subur Tbk.,PTPS.JK,Pengembangan
-839,BREN,Barito Renewables Energy Tbk.,BREN.JK,Utama
-840,STRK,Lovina Beach Brewery Tbk.,STRK.JK,Pengembangan
-841,KOKA,Koka Indonesia Tbk.,KOKA.JK,Pengembangan
-842,LOPI,Logisticsplus International Tbk,LOPI.JK,Akselerasi
-843,UDNG,Agro Bahari Nusantara Tbk.,UDNG.JK,Akselerasi
-844,RGAS,Kian Santang Muliatama Tbk.,RGAS.JK,Pengembangan
-845,MSTI,Mastersystem Infotama Tbk.,MSTI.JK,Utama
-846,IKPM,Ikapharmindo Putramas Tbk.,IKPM.JK,Pengembangan
-847,AYAM,Janu Putra Sejahtera Tbk.,AYAM.JK,Pengembangan
-848,SURI,Maja Agung Latexindo Tbk.,SURI.JK,Pengembangan
-849,ASLI,Asri Karya Lestari Tbk.,ASLI.JK,Pengembangan
-850,GRPH,Griptha Putra Persada Tbk.,GRPH.JK,Pengembangan
-851,SMGA,Sumber Mineral Global Abadi Tbk,SMGA.JK,Pengembangan
-852,UNTD,Terang Dunia Internusa Tbk.,UNTD.JK,Pengembangan
-853,TOSK,Topindo Solusi Komunika Tbk.,TOSK.JK,Pengembangan
-854,MPIX,Mitra Pedagang Indonesia Tbk.,MPIX.JK,Pengembangan
-855,ALII,Ancara Logistics Indonesia Tbk,ALII.JK,Utama
-856,MKAP,Multikarya Asia Pasifik Raya Tbk,MKAP.JK,Pengembangan
-857,MEJA,Harta Djaya Karya Tbk.,MEJA.JK,Akselerasi
-858,LIVE,Homeco Victoria Makmur Tbk.,LIVE.JK,Pengembangan
-859,HYGN,Ecocare Indo Pasifik Tbk.,HYGN.JK,Pengembangan
-860,BAIK,Bersama Mencapai Puncak Tbk.,BAIK.JK,Pengembangan
-861,VISI,Satu Visi Putra Tbk.,VISI.JK,Pengembangan
-862,AREA,Dunia Virtual Online Tbk.,AREA.JK,Pengembangan
-863,MHKI,Multi Hanna Kreasindo Tbk.,MHKI.JK,Pengembangan
-864,ATLA,Atlantis Subsea Indonesia Tbk.,ATLA.JK,Pengembangan
-865,DATA,Remala Abadi Tbk.,DATA.JK,Pengembangan
-866,SOLA,Xolare RCR Energy Tbk.,SOLA.JK,Pengembangan
-867,BATR,Benteng Api Technic Tbk.,BATR.JK,Pengembangan
-868,SPRE,Soraya Berjaya Indonesia Tbk.,SPRE.JK,Akselerasi
-869,PART,Cipta Perdana Lancar Tbk.,PART.JK,Pengembangan
-870,GOLF,Intra Golflink Resorts Tbk.,GOLF.JK,Utama
-871,ISEA,Indo American Seafoods Tbk.,ISEA.JK,Pengembangan
-872,BLES,Superior Prima Sukses Tbk.,BLES.JK,Pengembangan
-873,GUNA,Gunanusa Eramandiri Tbk.,GUNA.JK,Pengembangan
-874,LABS,UBC Medical Indonesia Tbk.,LABS.JK,Pengembangan
-875,DOSS,Global Sukses Digital Tbk.,DOSS.JK,Pengembangan
-876,NEST,Esta Indonesia Tbk.,NEST.JK,Pengembangan
-877,PTMR,Master Print Tbk.,PTMR.JK,Pengembangan
-878,VERN,Verona Indah Pictures Tbk.,VERN.JK,Pengembangan
-879,DAAZ,Daaz Bara Lestari Tbk.,DAAZ.JK,Utama
-880,BOAT,Newport Marine Services Tbk.,BOAT.JK,Pengembangan
-881,NAIK,Adiwarna Anugerah Abadi Tbk.,NAIK.JK,Pengembangan
-882,AADI,Adaro Andalan Indonesia Tbk.,AADI.JK,Utama
-883,MDIY,Daya Intiguna Yasa Tbk.,MDIY.JK,Utama
-884,KSIX,Kentanix Supra International Tbk,KSIX.JK,Pengembangan
-885,RATU,Raharja Energi Cepu Tbk.,RATU.JK,Pengembangan
-886,YOII,Asuransi Digital Bersama Tbk.,YOII.JK,Pengembangan
-887,HGII,Hero Global Investment Tbk.,HGII.JK,Pengembangan
-888,BRRC,Raja Roti Cemerlang Tbk.,BRRC.JK,Pemantauan Khusus
-889,DGWG,Delta Giri Wacana Tbk.,DGWG.JK,Utama
-890,CBDK,Bangun Kosambi Sukses Tbk.,CBDK.JK,Utama
-891,OBAT,Brigit Biofarmaka Teknologi Tbk,OBAT.JK,Pengembangan
-892,MINE,Sinar Terang Mandiri Tbk.,MINE.JK,Pengembangan
-893,ASPR,Asia Pramulia Tbk.,ASPR.JK,Pengembangan
-894,PSAT,Pancaran Samudera Transport Tbk,PSAT.JK,Pengembangan
-895,COIN,Indokripto Koin Semesta Tbk.,COIN.JK,Pengembangan
-896,CDIA,Chandra Daya Investasi Tbk.,CDIA.JK,Pengembangan
-897,BLOG,Trimitra Trans Persada Tbk.,BLOG.JK,Utama
-898,MERI,Merry Riana Edukasi Tbk.,MERI.JK,Pengembangan
-899,KAQI,Jantra Grupo Indonesia Tbk.,KAQI.JK,Pengembangan
-900,YUPI,Yupi Indo Jelly Gum Tbk.,YUPI.JK,Utama
-901,FORE,Fore Kopi Indonesia Tbk.,FORE.JK,Pengembangan
-902,MDLA,Medela Potentia Tbk.,MDLA.JK,Utama
-903,DKHH,Cipta Sarana Medika Tbk.,DKHH.JK,Pengembangan
-904,AYLS,Arkayana Lestari Grup Tbk.,AYLS.JK,Pengembangan
-905,DADA,Diamond Citra Propertindo Tbk.,DADA.JK,Pengembangan
-906,ASPI,Andalan Sakti Primaindo Tbk.,ASPI.JK,Pengembangan
-907,ESTA,Esta Multi Usaha Tbk.,ESTA.JK,Pengembangan
-908,BESS,Batulicin Nusantara Maritim Tbk.,BESS.JK,Pengembangan
-909,AMAN,Makmur Berkah Amanda Tbk.,AMAN.JK,Pengembangan
-910,CARE,Metro Healthcare Indonesia Tbk,CARE.JK,Pengembangan
-911,PIPA,Oxala Energy International Tbk,PIPA.JK,Pengembangan
-912,NCKL,Trimegah Bangun Persada Tbk.,NCKL.JK,Pengembangan
-913,MENN,Menn Teknologi Indonesia Tbk.,MENN.JK,Akselerasi
-914,AWAN,Era Digital Media Tbk.,AWAN.JK,Pengembangan
-915,MBMA,Merdeka Battery Materials Tbk.,MBMA.JK,Utama
-916,RAAM,Tripar Multivision Plus Tbk.,RAAM.JK,Utama
-917,DOOH,Era Media Sejahtera Tbk.,DOOH.JK,Pengembangan
-918,CGAS,Citra Nusantara Gemilang Tbk.,CGAS.JK,Pengembangan
-919,NICE,Adhi Kartiko Pratama Tbk.,NICE.JK,Pengembangan
-920,MSJA,Multi Spunindo Jaya Tbk.,MSJA.JK,Pengembangan
-921,SMLE,Sinergi Multi Lestarindo Tbk.,SMLE.JK,Pengembangan
-922,ACRO,Samcro Hyosung Adilestari Tbk.,ACRO.JK,Pengembangan
-923,MANG,Manggung Polahraya Tbk.,MANG.JK,Akselerasi
-924,WIFI,Solusi Sinergi Digital Tbk.,WIFI.JK,Pengembangan
-925,FAPA,FAP Agri Tbk.,FAPA.JK,Pengembangan
-926,DCII,DCI Indonesia Tbk.,DCII.JK,Pengembangan
-927,KETR,Ketrosden Triasmitra Tbk.,KETR.JK,Pengembangan
-928,DGNS,Diagnos Laboratorium Utama Tbk,DGNS.JK,Pengembangan
-929,UFOE,Damai Sejahtera Abadi Tbk.,UFOE.JK,Pengembangan
-930,CHEK,Diastika Biotekindo Tbk.,CHEK.JK,Pengembangan
-931,PMUI,Prima Multi Usaha Indonesia Tbk,PMUI.JK,Pengembangan
-932,EMAS,Merdeka Gold Resources Tbk.,EMAS.JK,Pengembangan
-933,PJHB,Pelayaran Jaya Hidup Baru Tbk.,PJHB.JK,Pengembangan
-934,RLCO,Abadi Lestari Indonesia Tbk.,RLCO.JK,Pengembangan
-935,SUPA,Super Bank Indonesia Tbk.,SUPA.JK,Pengembangan
-936,WBSA,BSA Logistics Indonesia Tbk.,WBSA.JK,Pengembangan
-937,JECX,Nitrasanata Dharma Tbk.,JECX.JK,Utama
-938,JELI,Niramas Utama Tbk.,JELI.JK,Pengembangan
-939,EMMI,Esa Medika Mandiri Tbk.,EMMI.JK,Pengembangan
-940,BACH,Bach Multi Global Tbk.,BACH.JK,Utama
-941,PRDL,Prodia Diagnostic Line Tbk.,PRDL.JK,Pengembangan
-942,RANS,Rans Entertainmen Indonesia Tbk,RANS.JK,Pengembangan
-943,WMPP,Widodo Makmur Perkasa Tbk.,WMPP.JK,Utama
-944,RMKE,RMK Energy Tbk.,RMKE.JK,Utama
-945,OBMD,OBM Drilchem Tbk.,OBMD.JK,Pengembangan
-946,AVIA,Avia Avian Tbk.,AVIA.JK,Utama
-947,IPPE,Indo Pureco Pratama Tbk.,IPPE.JK,Pengembangan
-948,NASI,Wahana Inti Makmur Tbk.,NASI.JK,Pengembangan
-949,BSML,Bintang Samudera Mandiri Lines Tbk,BSML.JK,Pengembangan
-950,DRMA,Dharma Polimetal Tbk.,DRMA.JK,Utama
-951,ADMF,Adira Dinamika Multi Finance Tbk,ADMF.JK,Pengembangan
-952,ADMG,Polychem Indonesia Tbk,ADMG.JK,Pengembangan
-953,ADRO,Alamtri Resources Indonesia Tbk,ADRO.JK,Utama
-954,AGII,Samator Indo Gas Tbk.,AGII.JK,Pengembangan
-955,AGRO,Bank Raya Indonesia Tbk.,AGRO.JK,Utama
-956,AGRS,Bank IBK Indonesia Tbk.,AGRS.JK,Pengembangan
-957,AHAP,Asuransi Harta Aman Pratama Tbk,AHAP.JK,Pengembangan
-958,AIMS,Artha Mahiya Investama Tbk.,AIMS.JK,Pengembangan
-959,PNSE,Pudjiadi & Sons Tbk.,PNSE.JK,Pengembangan
-960,POLY,Asia Pacific Fibers Tbk,POLY.JK,Pemantauan Khusus
-961,POOL,Pool Advista Indonesia Tbk.,POOL.JK,Pengembangan
-962,PPRO,PP Properti Tbk.,PPRO.JK,Utama
+129,CPIN,Charoen Pokphand Indonesia Tbk,CPIN.JK,Utama
+130,CPRO,Central Proteina Prima Tbk.,CPRO.JK,Pengembangan
+131,CSAP,Catur Sentosa Adiprana Tbk.,CSAP.JK,Pengembangan
+132,CTBN,Citra Tubindo Tbk.,CTBN.JK,Utama
+133,CTRA,Ciputra Development Tbk.,CTRA.JK,Utama
+134,CTTH,Citatah Tbk.,CTTH.JK,Pengembangan
+135,DART,Duta Anggada Realty Tbk.,DART.JK,Pengembangan
+136,DEFI,Danasupra Erapacific Tbk.,DEFI.JK,Pengembangan
+137,DEWA,Darma Henwa Tbk,DEWA.JK,Utama
+138,DGIK,Nusa Konstruksi Enjiniring Tbk,DGIK.JK,Pengembangan
+139,DILD,Intiland Development Tbk.,DILD.JK,Utama
+140,DKFT,Central Omega Resources Tbk.,DKFT.JK,Utama
+141,DLTA,Delta Djakarta Tbk.,DLTA.JK,Pengembangan
+142,DMAS,Puradelta Lestari Tbk.,DMAS.JK,Utama
+143,DNAR,Bank Oke Indonesia Tbk.,DNAR.JK,Pengembangan
+144,DNET,Indoritel Makmur Internasional Tbk.,DNET.JK,Pengembangan
+145,DOID,BUMA Internasional Grup Tbk.,DOID.JK,Pengembangan
+146,DPNS,Duta Pertiwi Nusantara Tbk.,DPNS.JK,Pengembangan
+147,DSFI,Dharma Samudera Fishing Indust,DSFI.JK,Pengembangan
+148,DSNG,Dharma Satya Nusantara Tbk.,DSNG.JK,Utama
+149,DSSA,Dian Swastatika Sentosa Tbk,DSSA.JK,Utama
+150,DUTI,Duta Pertiwi Tbk,DUTI.JK,Pengembangan
+151,DVLA,Darya-Varia Laboratoria Tbk.,DVLA.JK,Pengembangan
+152,DYAN,Dyandra Media International Tbk.,DYAN.JK,Pengembangan
+153,ECII,Electronic City Indonesia Tbk.,ECII.JK,Pengembangan
+154,EKAD,Ekadharma International Tbk.,EKAD.JK,Pengembangan
+155,ELSA,Elnusa Tbk.,ELSA.JK,Utama
+156,ELTY,Bakrieland Development Tbk.,ELTY.JK,Pengembangan
+157,EMDE,Megapolitan Developments Tbk.,EMDE.JK,Pengembangan
+158,EMTK,Elang Mahkota Teknologi Tbk.,EMTK.JK,Utama
+159,ENRG,Energi Mega Persada Tbk.,ENRG.JK,Pengembangan
+160,EPMT,Enseval Putera Megatrading Tbk,EPMT.JK,Utama
+161,ERAA,Erajaya Swasembada Tbk.,ERAA.JK,Utama
+162,ERTX,Eratex Djaja Tbk.,ERTX.JK,Pengembangan
+163,ESSA,ESSA Industries Indonesia Tbk.,ESSA.JK,Utama
+164,ESTI,Ever Shine Tex Tbk.,ESTI.JK,Pengembangan
+165,ETWA,Eterindo Wahanatama Tbk,ETWA.JK,Pemantauan Khusus
+166,EXCL,XLSMART Telecom Sejahtera Tbk.,EXCL.JK,Utama
+167,FAST,Fast Food Indonesia Tbk.,FAST.JK,Pengembangan
+168,FASW,Fajar Surya Wisesa Tbk.,FASW.JK,Pengembangan
+169,FISH,FKS Multi Agro Tbk.,FISH.JK,Pengembangan
+170,FMII,Fortune Mate Indonesia Tbk,FMII.JK,Pengembangan
+171,FORU,Fortune Indonesia Tbk,FORU.JK,Pengembangan
+172,FPNI,Lotte Chemical Titan Tbk.,FPNI.JK,Pengembangan
+173,GAMA,Aksara Global Development Tbk.,GAMA.JK,Pengembangan
+174,GDST,Gunawan Dianjaya Steel Tbk.,GDST.JK,Pengembangan
+175,GDYR,Goodyear Indonesia Tbk.,GDYR.JK,Pengembangan
+176,GEMA,Gema Grahasarana Tbk.,GEMA.JK,Pengembangan
+177,GEMS,Golden Energy Mines Tbk.,GEMS.JK,Utama
+178,GGRM,Gudang Garam Tbk.,GGRM.JK,Utama
+179,GIAA,Garuda Indonesia (Persero) Tbk,GIAA.JK,Pemantauan Khusus
+180,GJTL,Gajah Tunggal Tbk.,GJTL.JK,Utama
+181,GLOB,Globe Kita Terang Tbk.,GLOB.JK,Pemantauan Khusus
+182,GMTD,Gowa Makassar Tourism Development Tbk,GMTD.JK,Pengembangan
+183,GOLD,Visi Telekomunikasi Infrastruktur Tbk.,GOLD.JK,Pengembangan
+184,GPRA,Perdana Gapuraprima Tbk.,GPRA.JK,Pengembangan
+185,GSMF,Equity Development Investment Tbk,GSMF.JK,Pengembangan
+186,GTBO,Garda Tujuh Buana Tbk,GTBO.JK,Pemantauan Khusus
+187,GWSA,Greenwood Sejahtera Tbk.,GWSA.JK,Pengembangan
+188,GZCO,Gozco Plantations Tbk.,GZCO.JK,Pengembangan
+189,HADE,Himalaya Energi Perkasa Tbk.,HADE.JK,Pengembangan
+190,HDFA,Radana Bhaskara Finance Tbk.,HDFA.JK,Pengembangan
+191,HERO,DFI Retail Nusantara Tbk.,HERO.JK,Pengembangan
+192,HEXA,Hexindo Adiperkasa Tbk.,HEXA.JK,Utama
+193,HITS,Humpuss Intermoda Transportasi Tbk,HITS.JK,Pengembangan
+194,HMSP,H.M. Sampoerna Tbk.,HMSP.JK,Utama
+195,HOME,Hotel Mandarine Regency Tbk.,HOME.JK,Pengembangan
+196,HOTL,Saraswati Griya Lestari Tbk.,HOTL.JK,Pemantauan Khusus
+197,HRUM,Harum Energy Tbk.,HRUM.JK,Utama
+198,IATA,Karya Pacific Energy Tbk.,IATA.JK,Pengembangan
+199,IBFN,Intan Baru Prana Tbk.,IBFN.JK,Pemantauan Khusus
+200,IBST,Inti Bangun Sejahtera Tbk.,IBST.JK,Pengembangan
+201,ICBP,Indofood CBP Sukses Makmur Tbk,ICBP.JK,Utama
+202,ICON,Island Concepts Indonesia Tbk.,ICON.JK,Pengembangan
+203,IGAR,Champion Pacific Indonesia Tbk,IGAR.JK,Pengembangan
+204,IIKP,Inti Agri Resources Tbk,IIKP.JK,Pengembangan
+205,IKAI,Intikeramik Alamasri Industri Tbk,IKAI.JK,Pengembangan
+206,IKBI,Sumi Indo Kabel Tbk.,IKBI.JK,Pengembangan
+207,IMAS,Indomobil Sukses Internasional Tbk,IMAS.JK,Utama
+208,IMJS,Indomobil Multi Jasa Tbk.,IMJS.JK,Pengembangan
+209,IMPC,Impack Pratama Industri Tbk.,IMPC.JK,Utama
+210,INAF,Indofarma Tbk.,INAF.JK,Pemantauan Khusus
+211,INAI,Indal Aluminium Industry Tbk.,INAI.JK,Pengembangan
+212,INCI,Intanwijaya Internasional Tbk,INCI.JK,Pengembangan
+213,INCO,Vale Indonesia Tbk.,INCO.JK,Utama
+214,INDF,Indofood Sukses Makmur Tbk.,INDF.JK,Utama
+215,INDR,Indo-Rama Synthetics Tbk.,INDR.JK,Pengembangan
+216,INDS,Indospring Tbk.,INDS.JK,Pengembangan
+217,INDX,Tanah Laut Tbk,INDX.JK,Pengembangan
+218,INDY,Indika Energy Tbk.,INDY.JK,Utama
+219,INKP,Indah Kiat Pulp & Paper Tbk.,INKP.JK,Utama
+220,INPC,Bank Artha Graha Internasional Tbk,INPC.JK,Pengembangan
+221,INPP,Indonesian Paradise Property Tbk,INPP.JK,Pengembangan
+222,INRU,Toba Pulp Lestari Tbk.,INRU.JK,Pengembangan
+223,INTA,Intraco Penta Tbk.,INTA.JK,Pemantauan Khusus
+224,INTD,Inter Delta Tbk,INTD.JK,Pengembangan
+225,INTP,Indocement Tunggal Prakarsa Tbk,INTP.JK,Utama
+226,IPOL,Indopoly Swakarsa Industry Tbk,IPOL.JK,Pengembangan
+227,ISAT,Indosat Tbk.,ISAT.JK,Utama
+228,ISSP,Steel Pipe Industry of Indonesia Tbk,ISSP.JK,Utama
+229,ITMA,Sumber Energi Andalan Tbk.,ITMA.JK,Pengembangan
+230,ITMG,Indo Tambangraya Megah Tbk.,ITMG.JK,Utama
+231,JAWA,Jaya Agra Wattie Tbk.,JAWA.JK,Pengembangan
+232,JECC,Jembo Cable Company Tbk.,JECC.JK,Pengembangan
+233,JIHD,Jakarta International Hotels & Development Tbk,JIHD.JK,Pengembangan
+234,JKON,Jaya Konstruksi Manggala Pratama Tbk,JKON.JK,Utama
+235,JPFA,Japfa Comfeed Indonesia Tbk.,JPFA.JK,Utama
+236,JRPT,Jaya Real Property Tbk.,JRPT.JK,Utama
+237,JSMR,Jasa Marga (Persero) Tbk.,JSMR.JK,Utama
+238,JSPT,Jakarta Setiabudi Internasional Tbk,JSPT.JK,Utama
+239,JTPE,Jasuindo Tiga Perkasa Tbk.,JTPE.JK,Utama
+240,KAEF,Kimia Farma (Persero) Tbk.,KAEF.JK,Pengembangan
+241,KARW,Meratus Jasa Prima Tbk.,KARW.JK,Pemantauan Khusus
+242,KBLI,KMI Wire & Cable Tbk.,KBLI.JK,Utama
+243,KBLM,Kabelindo Murni Tbk.,KBLM.JK,Pengembangan
+244,KBLV,First Media Tbk.,KBLV.JK,Pengembangan
+245,KBRI,Kertas Basuki Rachmat Indonesia Tbk,KBRI.JK,Pemantauan Khusus
+246,KDSI,Kedawung Setia Industrial Tbk.,KDSI.JK,Pengembangan
+247,KIAS,Keramika Indonesia Assosiasi Tbk,KIAS.JK,Pengembangan
+248,KICI,Kedaung Indah Can Tbk,KICI.JK,Pengembangan
+249,KIJA,Kawasan Industri Jababeka Tbk.,KIJA.JK,Utama
+250,KKGI,Resource Alam Indonesia Tbk.,KKGI.JK,Utama
+251,KLBF,Kalbe Farma Tbk.,KLBF.JK,Utama
+252,KOBX,Kobexindo Tractors Tbk.,KOBX.JK,Pengembangan
+253,KOIN,Kokoh Inti Arebama Tbk,KOIN.JK,Pemantauan Khusus
+254,KONI,Perdana Bangun Pusaka Tbk,KONI.JK,Pengembangan
+255,KOPI,Mitra Energi Persada Tbk.,KOPI.JK,Pengembangan
+256,KPIG,MNC Tourism Indonesia Tbk.,KPIG.JK,Utama
+257,KRAS,Krakatau Steel (Persero) Tbk.,KRAS.JK,Pengembangan
+258,KREN,Quantum Clovera Investama Tbk.,KREN.JK,Pengembangan
+259,LAPD,Leyand International Tbk.,LAPD.JK,Pemantauan Khusus
+260,LEAD,Logindo Samudramakmur Tbk.,LEAD.JK,Pengembangan
+261,LINK,Link Net Tbk.,LINK.JK,Pengembangan
+262,LION,Lion Metal Works Tbk.,LION.JK,Pengembangan
+263,LMPI,Langgeng Makmur Industri Tbk.,LMPI.JK,Pengembangan
+264,LMSH,Lionmesh Prima Tbk.,LMSH.JK,Pengembangan
+265,LPCK,Lippo Cikarang Tbk,LPCK.JK,Utama
+266,LPGI,Lippo General Insurance Tbk.,LPGI.JK,Pengembangan
+267,LPIN,Multi Prima Sejahtera Tbk,LPIN.JK,Pengembangan
+268,LPKR,Lippo Karawaci Tbk.,LPKR.JK,Utama
+269,LPLI,Star Pacific Tbk,LPLI.JK,Pengembangan
+270,LPPF,MDS Retailing Tbk.,LPPF.JK,Utama
+271,LPPS,Lenox Pasifik Investama Tbk.,LPPS.JK,Pengembangan
+272,LRNA,Eka Sari Lorena Transport Tbk.,LRNA.JK,Pengembangan
+273,LSIP,PP London Sumatra Indonesia Tbk,LSIP.JK,Utama
+274,LTLS,Lautan Luas Tbk.,LTLS.JK,Utama
+275,MAGP,Multi Agro Gemilang Plantation Tbk,MAGP.JK,Pengembangan
+276,MAIN,Malindo Feedmill Tbk.,MAIN.JK,Utama
+277,MAPI,Mitra Adiperkasa Tbk.,MAPI.JK,Utama
+278,MAYA,Bank Mayapada Internasional Tbk,MAYA.JK,Utama
+279,MBAP,Mitrabara Adiperdana Tbk.,MBAP.JK,Pengembangan
+280,MBSS,Mitrabahtera Segara Sejati Tbk,MBSS.JK,Utama
+281,MBTO,Martina Berto Tbk.,MBTO.JK,Pengembangan
+282,MCOR,Bank China Construction Bank Indonesia Tbk,MCOR.JK,Utama
+283,MDIA,Intermedia Capital Tbk.,MDIA.JK,Pengembangan
+284,MDKA,Merdeka Copper Gold Tbk.,MDKA.JK,Utama
+285,MDLN,Modernland Realty Tbk.,MDLN.JK,Pengembangan
+286,MDRN,Modern Internasional Tbk.,MDRN.JK,Pemantauan Khusus
+287,MEDC,Medco Energi Internasional Tbk,MEDC.JK,Utama
+288,MEGA,Bank Mega Tbk.,MEGA.JK,Utama
+289,MERK,Merck Tbk.,MERK.JK,Utama
+290,META,Nusantara Infrastructure Tbk.,META.JK,Pengembangan
+291,MFMI,Multifiling Mitra Indonesia Tbk,MFMI.JK,Pengembangan
+292,MGNA,Magna Investama Mandiri Tbk.,MGNA.JK,Pengembangan
+293,MICE,Multi Indocitra Tbk.,MICE.JK,Pengembangan
+294,MIDI,Midi Utama Indonesia Tbk.,MIDI.JK,Utama
+295,MIKA,Mitra Keluarga Karyasehat Tbk.,MIKA.JK,Utama
+296,MIRA,Mitra International Resources Tbk,MIRA.JK,Pengembangan
+297,MITI,Mitra Investindo Tbk.,MITI.JK,Pengembangan
+298,MKPI,Metropolitan Kentjana Tbk.,MKPI.JK,Pengembangan
+299,MLBI,Multi Bintang Indonesia Tbk.,MLBI.JK,Utama
+300,MLIA,Mulia Industrindo Tbk,MLIA.JK,Pengembangan
+301,MLPL,Multipolar Tbk.,MLPL.JK,Utama
+302,MLPT,Multipolar Technology Tbk.,MLPT.JK,Utama
+303,MMLP,Mega Manunggal Property Tbk.,MMLP.JK,Pengembangan
+304,MNCN,Media Nusantara Citra Tbk.,MNCN.JK,Utama
+305,MPMX,Mitra Pinasthika Mustika Tbk.,MPMX.JK,Utama
+306,MPPA,Matahari Putra Prima Tbk.,MPPA.JK,Pengembangan
+307,MRAT,Mustika Ratu Tbk.,MRAT.JK,Pengembangan
+308,MREI,Maskapai Reasuransi Indonesia Tbk,MREI.JK,Pengembangan
+309,MSKY,MNC Sky Vision Tbk.,MSKY.JK,Pengembangan
+310,MTDL,Metrodata Electronics Tbk.,MTDL.JK,Utama
+311,MTFN,Capitalinc Investment Tbk.,MTFN.JK,Pemantauan Khusus
+312,MTLA,Metropolitan Land Tbk.,MTLA.JK,Utama
+313,MTSM,Metro Realty Tbk.,MTSM.JK,Pengembangan
+314,MYOH,Samindo Resources Tbk.,MYOH.JK,Utama
+315,MYOR,Mayora Indah Tbk.,MYOR.JK,Utama
+316,MYTX,Asia Pacific Investama Tbk.,MYTX.JK,Pemantauan Khusus
+317,NELY,Pelayaran Nelly Dwi Putri Tbk.,NELY.JK,Pengembangan
+318,NIKL,Pelat Timah Nusantara Tbk.,NIKL.JK,Pengembangan
+319,NIRO,City Retail Developments Tbk.,NIRO.JK,Pengembangan
+320,NISP,Bank OCBC NISP Tbk.,NISP.JK,Utama
+321,NOBU,Bank Nationalnobu Tbk.,NOBU.JK,Utama
+322,NRCA,Nusa Raya Cipta Tbk.,NRCA.JK,Utama
+323,OCAP,Onix Capital Tbk.,OCAP.JK,Pemantauan Khusus
+324,OKAS,Ancora Indonesia Resources Tbk,OKAS.JK,Pengembangan
+325,OMRE,Indonesia Prima Property Tbk,OMRE.JK,Pengembangan
+326,PADI,Minna Padi Investama Sekuritas Tbk,PADI.JK,Pengembangan
+327,PALM,Provident Investasi Bersama Tbk,PALM.JK,Utama
+328,PANR,Panorama Sentrawisata Tbk.,PANR.JK,Pengembangan
+329,PANS,Panin Sekuritas Tbk.,PANS.JK,Utama
+330,PBRX,Pan Brothers Tbk.,PBRX.JK,Pengembangan
+331,PDES,Destinasi Tirta Nusantara Tbk,PDES.JK,Pengembangan
+332,PEGE,Panca Global Kapital Tbk.,PEGE.JK,Pengembangan
+333,PGAS,Perusahaan Gas Negara (Persero) Tbk,PGAS.JK,Utama
+334,PGLI,Pembangunan Graha Lestari Indah Tbk,PGLI.JK,Pengembangan
+335,PICO,Pelangi Indah Canindo Tbk,PICO.JK,Pengembangan
+336,PJAA,Pembangunan Jaya Ancol Tbk.,PJAA.JK,Pengembangan
+337,PKPK,Paragon Karya Perkasa Tbk.,PKPK.JK,Pengembangan
+338,PLIN,Plaza Indonesia Realty Tbk.,PLIN.JK,Pengembangan
+339,PNBN,Bank Pan Indonesia Tbk,PNBN.JK,Utama
+340,PNBS,Bank Panin Dubai Syariah Tbk.,PNBS.JK,Pengembangan
+341,PNIN,Paninvest Tbk.,PNIN.JK,Utama
+342,PNLF,Panin Financial Tbk.,PNLF.JK,Utama
+343,PSAB,J Resources Asia Pasifik Tbk.,PSAB.JK,Pengembangan
+344,PSDN,Prasidha Aneka Niaga Tbk,PSDN.JK,Pengembangan
+345,PSKT,Red Planet Indonesia Tbk.,PSKT.JK,Pengembangan
+346,PTBA,Bukit Asam (Persero) Tbk.,PTBA.JK,Utama
+347,PTIS,Indo Straits Tbk.,PTIS.JK,Pengembangan
+348,PTPP,PP (Persero) Tbk.,PTPP.JK,Pengembangan
+349,PTRO,Petrosea Tbk.,PTRO.JK,Utama
+350,PTSN,Sat Nusapersada Tbk,PTSN.JK,Pengembangan
+351,PTSP,Pioneerindo Gourmet International Tbk,PTSP.JK,Pengembangan
+352,PUDP,Pudjiadi Prestige Tbk.,PUDP.JK,Pengembangan
+353,PWON,Pakuwon Jati Tbk.,PWON.JK,Utama
+354,PYFA,Pyridam Farma Tbk,PYFA.JK,Pengembangan
+355,RAJA,Rukun Raharja Tbk.,RAJA.JK,Utama
+356,RALS,Ramayana Lestari Sentosa Tbk.,RALS.JK,Utama
+357,RANC,Supra Boga Lestari Tbk.,RANC.JK,Pengembangan
+358,RBMS,Ristia Bintang Mahkotasejati Tbk,RBMS.JK,Pengembangan
+359,RDTX,Roda Vivatex Tbk,RDTX.JK,Pengembangan
+360,RELI,Reliance Sekuritas Indonesia Tbk,RELI.JK,Pengembangan
+361,RICY,Ricky Putra Globalindo Tbk,RICY.JK,Pengembangan
+362,RIGS,Rig Tenders Indonesia Tbk.,RIGS.JK,Pengembangan
+363,RIMO,Rimo International Lestari Tbk,RIMO.JK,Pengembangan
+364,RODA,Pikko Land Development Tbk.,RODA.JK,Pengembangan
+365,ROTI,Nippon Indosari Corpindo Tbk.,ROTI.JK,Pengembangan
+366,RUIS,Radiant Utama Interinsco Tbk.,RUIS.JK,Pengembangan
+367,SAFE,Steady Safe Tbk,SAFE.JK,Pengembangan
+368,SAME,Sarana Meditama Metropolitan Tbk,SAME.JK,Pengembangan
+369,SCCO,Supreme Cable Manufacturing & Commerce Tbk,SCCO.JK,Pengembangan
+370,SCMA,Surya Citra Media Tbk.,SCMA.JK,Utama
+371,SCPI,Organon Pharma Indonesia Tbk.,SCPI.JK,Pengembangan
+372,SDMU,Sidomulyo Selaras Tbk.,SDMU.JK,Pengembangan
+373,SDPC,Millennium Pharmacon International Tbk,SDPC.JK,Pengembangan
+374,SDRA,Bank Woori Saudara Indonesia 1906 Tbk,SDRA.JK,Pengembangan
+375,SGRO,Prime Agri Resources Tbk.,SGRO.JK,Utama
+376,SHID,Hotel Sahid Jaya International,SHID.JK,Pengembangan
+377,SIDO,Industri Jamu Dan Farmasi Sido Muncul Tbk,SIDO.JK,Utama
+378,SILO,Siloam International Hospitals Tbk.,SILO.JK,Utama
+379,SIMA,Siwani Makmur Tbk,SIMA.JK,Pemantauan Khusus
+380,SIMP,Salim Ivomas Pratama Tbk.,SIMP.JK,Utama
+381,SIPD,Sreeya Sewu Indonesia Tbk.,SIPD.JK,Pengembangan
+382,SKBM,Sekar Bumi Tbk.,SKBM.JK,Pengembangan
+383,SKLT,Sekar Laut Tbk.,SKLT.JK,Pengembangan
+384,SMAR,Sinar Mas Agro Resources and Technology Tbk,SMAR.JK,Utama
+385,SMBR,Semen Baturaja (Persero) Tbk.,SMBR.JK,Pengembangan
+386,SMCB,Solusi Bangun Indonesia Tbk.,SMCB.JK,Pengembangan
+387,SMDM,Suryamas Dutamakmur Tbk.,SMDM.JK,Pengembangan
+388,SMDR,Samudera Indonesia  Tbk.,SMDR.JK,Utama
+389,SMGR,Semen Indonesia (Persero) Tbk.,SMGR.JK,Utama
+390,SMMA,Sinarmas Multiartha Tbk.,SMMA.JK,Pengembangan
+391,SMMT,Golden Eagle Energy Tbk.,SMMT.JK,Pengembangan
+392,SMRA,Summarecon Agung Tbk.,SMRA.JK,Utama
+393,SMRU,SMR Utama Tbk.,SMRU.JK,Pemantauan Khusus
+394,SMSM,Selamat Sempurna Tbk.,SMSM.JK,Utama
+395,SOCI,Soechi Lines Tbk.,SOCI.JK,Utama
+396,SONA,Sona Topas Tourism Industry Tbk,SONA.JK,Pengembangan
+397,SPMA,Suparma Tbk.,SPMA.JK,Pengembangan
+398,SQMI,Wilton Makmur Indonesia Tbk.,SQMI.JK,Pengembangan
+399,SRAJ,Sejahteraraya Anugrahjaya Tbk.,SRAJ.JK,Pengembangan
+400,SRSN,Indo Acidatama Tbk,SRSN.JK,Pengembangan
+401,SRTG,Saratoga Investama Sedaya Tbk.,SRTG.JK,Utama
+402,SSIA,Surya Semesta Internusa Tbk.,SSIA.JK,Utama
+403,SSMS,Sawit Sumbermas Sarana Tbk.,SSMS.JK,Utama
+404,SSTM,Sunson Textile Manufacture Tbk,SSTM.JK,Pengembangan
+405,STAR,Calculus Global Ventures Tbk.,STAR.JK,Pengembangan
+406,STTP,Siantar Top Tbk.,STTP.JK,Pengembangan
+407,SULI,SLJ Global Tbk.,SULI.JK,Pengembangan
+408,SUPR,Solusi Tunas Pratama Tbk.,SUPR.JK,Pengembangan
+409,TALF,Tunas Alfin Tbk.,TALF.JK,Pengembangan
+410,TARA,Agung Semesta Sejahtera Tbk.,TARA.JK,Pengembangan
+411,TAXI,Express Transindo Utama Tbk.,TAXI.JK,Pengembangan
+412,TBIG,Tower Bersama Infrastructure Tbk,TBIG.JK,Utama
+413,TBLA,Tunas Baru Lampung Tbk.,TBLA.JK,Utama
+414,TBMS,Tembaga Mulia Semanan Tbk.,TBMS.JK,Pengembangan
+415,TCID,Mandom Indonesia Tbk.,TCID.JK,Pengembangan
+416,TFCO,Tifico Fiber Indonesia Tbk.,TFCO.JK,Pengembangan
+417,TGKA,Tigaraksa Satria Tbk.,TGKA.JK,Pengembangan
+418,TIFA,KDB Tifa Finance Tbk.,TIFA.JK,Pengembangan
+419,TINS,TIMAH (Persero) Tbk.,TINS.JK,Utama
+420,TIRA,Tira Austenite Tbk,TIRA.JK,Pengembangan
+421,TIRT,Tirta Mahakam Resources Tbk,TIRT.JK,Pengembangan
+422,TKIM,Pabrik Kertas Tjiwi Kimia Tbk.,TKIM.JK,Utama
+423,TLKM,Telkom Indonesia (Persero) Tbk,TLKM.JK,Utama
+424,TMAS,Temas Tbk.,TMAS.JK,Utama
+425,TMPO,Tempo Intimedia Tbk.,TMPO.JK,Pengembangan
+426,TOBA,TBS Energi Utama Tbk.,TOBA.JK,Utama
+427,TOTL,Total Bangun Persada Tbk.,TOTL.JK,Utama
+428,TOTO,Surya Toto Indonesia Tbk.,TOTO.JK,Pengembangan
+429,TOWR,Sarana Menara Nusantara Tbk.,TOWR.JK,Utama
+430,TPIA,Chandra Asri Pacific Tbk.,TPIA.JK,Utama
+431,TPMA,Trans Power Marine Tbk.,TPMA.JK,Utama
+432,TRAM,Trada Alam Minera Tbk.,TRAM.JK,Pengembangan
+433,TRIM,Trimegah Sekuritas Indonesia Tbk,TRIM.JK,Utama
+434,TRIO,Trikomsel Oke Tbk.,TRIO.JK,Pemantauan Khusus
+435,TRIS,Trisula International Tbk.,TRIS.JK,Pengembangan
+436,TRST,Trias Sentosa Tbk.,TRST.JK,Pengembangan
+437,TRUS,Trust Finance Indonesia Tbk,TRUS.JK,Pengembangan
+438,TSPC,Tempo Scan Pacific Tbk.,TSPC.JK,Utama
+439,ULTJ,Ultrajaya Milk Industry & Trading Company Tbk,ULTJ.JK,Utama
+440,UNIC,Unggul Indah Cahaya Tbk.,UNIC.JK,Pengembangan
+441,UNSP,Bakrie Sumatera Plantations Tbk,UNSP.JK,Pengembangan
+442,UNTR,United Tractors Tbk.,UNTR.JK,Utama
+443,UNVR,Unilever Indonesia Tbk.,UNVR.JK,Utama
+444,VICO,Victoria Investama Tbk.,VICO.JK,Utama
+445,VINS,Victoria Insurance Tbk.,VINS.JK,Pengembangan
+446,VIVA,Visi Media Asia Tbk.,VIVA.JK,Pengembangan
+447,VOKS,Voksel Electric Tbk.,VOKS.JK,Pengembangan
+448,VRNA,Mizuho Leasing Indonesia Tbk.,VRNA.JK,Pengembangan
+449,WAPO,Wahana Pronatural Tbk.,WAPO.JK,Pengembangan
+450,WEHA,WEHA Transportasi Indonesia Tbk,WEHA.JK,Pengembangan
+451,WICO,Wicaksana Overseas International Tbk,WICO.JK,Pemantauan Khusus
+452,WIIM,Wismilak Inti Makmur Tbk.,WIIM.JK,Utama
+453,WIKA,Wijaya Karya (Persero) Tbk.,WIKA.JK,Pengembangan
+454,WINS,Wintermar Offshore Marine Tbk.,WINS.JK,Utama
+455,WOMF,Wahana Ottomitra Multiartha Tbk,WOMF.JK,Pengembangan
+456,WSKT,Waskita Karya (Persero) Tbk.,WSKT.JK,Pengembangan
+457,WTON,Wijaya Karya Beton Tbk.,WTON.JK,Utama
+458,YPAS,Yanaprima Hastapersada Tbk,YPAS.JK,Pengembangan
+459,YULE,Yulie Sekuritas Indonesia Tbk.,YULE.JK,Pengembangan
+460,ZBRA,Dosni Roha Indonesia Tbk.,ZBRA.JK,Pemantauan Khusus
+461,SHIP,Sillo Maritime Perdana Tbk.,SHIP.JK,Utama
+462,CASA,Capital Financial Indonesia Tbk,CASA.JK,Pengembangan
+463,DAYA,Duta Intidaya Tbk.,DAYA.JK,Pengembangan
+464,DPUM,Dua Putra Utama Makmur Tbk.,DPUM.JK,Pengembangan
+465,IDPR,Indonesia Pondasi Raya Tbk.,IDPR.JK,Pengembangan
+466,JGLE,Graha Andrasentra Propertindo Tbk.,JGLE.JK,Pengembangan
+467,KINO,Kino Indonesia Tbk.,KINO.JK,Pengembangan
+468,MARI,Mahaka Radio Integra Tbk.,MARI.JK,Pemantauan Khusus
+469,MKNT,Mitra Komunikasi Nusantara Tbk,MKNT.JK,Pengembangan
+470,OASA,Maharaksa Biru Energi Tbk.,OASA.JK,Pengembangan
+471,POWR,Cikarang Listrindo Tbk.,POWR.JK,Utama
+472,INCF,Indo Komoditi Korpora Tbk.,INCF.JK,Pengembangan
+473,WSBP,Waskita Beton Precast Tbk.,WSBP.JK,Pemantauan Khusus
+474,PBSA,Paramita Bangun Sarana Tbk.,PBSA.JK,Utama
+475,PRDA,Prodia Widyahusada Tbk.,PRDA.JK,Utama
+476,BOGA,Apollo Global Interactive Tbk.,BOGA.JK,Pengembangan
+477,BRIS,Bank Syariah Indonesia (Persero) Tbk,BRIS.JK,Utama
+478,PORT,Nusantara Pelabuhan Handal Tbk,PORT.JK,Pengembangan
+479,CARS,Industri dan Perdagangan Bintraco Dharma Tbk,CARS.JK,Utama
+480,MINA,Sanurhasta Mitra Tbk.,MINA.JK,Pengembangan
+481,CLEO,Sariguna Primatirta Tbk.,CLEO.JK,Utama
+482,TAMU,Pelayaran Tamarin Samudra Tbk.,TAMU.JK,Pengembangan
+483,CSIS,Cahayasakti Investindo Sukses Tbk,CSIS.JK,Pengembangan
+484,TGRA,Terregra Asia Energy Tbk.,TGRA.JK,Pemantauan Khusus
+485,FIRE,Alfa Energi Investama Tbk.,FIRE.JK,Pengembangan
+486,TOPS,Totalindo Eka Persada Tbk.,TOPS.JK,Pemantauan Khusus
+487,KMTR,Kirana Megatara Tbk.,KMTR.JK,Pengembangan
+488,ARMY,Armidian Karyatama Tbk.,ARMY.JK,Pengembangan
+489,MAPB,MAP Boga Adiperkasa Tbk.,MAPB.JK,Pengembangan
+490,WOOD,Integra Indocabinet Tbk.,WOOD.JK,Utama
+491,HRTA,Hartadinata Abadi Tbk.,HRTA.JK,Utama
+492,HOKI,Buyung Poetra Sembada Tbk.,HOKI.JK,Pengembangan
+493,MPOW,Megapower Makmur Tbk.,MPOW.JK,Pengembangan
+494,MARK,Mark Dynamics Indonesia Tbk.,MARK.JK,Utama
+495,NASA,Andalan Perkasa Abadi Tbk.,NASA.JK,Pengembangan
+496,MDKI,Emdeki Utama Tbk.,MDKI.JK,Pengembangan
+497,BELL,Trisula Textile Industries Tbk,BELL.JK,Pengembangan
+498,KIOS,Kioson Komersial Indonesia Tbk,KIOS.JK,Pengembangan
+499,GMFI,Garuda Maintenance Facility Aero Asia Tbk.,GMFI.JK,Pengembangan
+500,MTWI,Malacca Trust Wuwungan Insurance Tbk.,MTWI.JK,Pengembangan
+501,ZINC,Kapuas Prima Coal Tbk.,ZINC.JK,Pemantauan Khusus
+502,MCAS,M Cash Integrasi Tbk.,MCAS.JK,Pengembangan
+503,PPRE,PP Presisi Tbk.,PPRE.JK,Pengembangan
+504,WEGE,Wijaya Karya Bangunan Gedung Tbk.,WEGE.JK,Pengembangan
+505,PSSI,IMC Pelita Logistik Tbk.,PSSI.JK,Utama
+506,MORA,Ekamas Mora Republik Tbk.,MORA.JK,Utama
+507,DWGL,Dwi Guna Laksana Tbk.,DWGL.JK,Pengembangan
+508,PBID,Panca Budi Idaman Tbk.,PBID.JK,Utama
+509,JMAS,Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk,JMAS.JK,Pengembangan
+510,CAMP,Campina Ice Cream Industry Tbk,CAMP.JK,Pengembangan
+511,IPCM,Jasa Armada Indonesia Tbk.,IPCM.JK,Pengembangan
+512,PCAR,Prima Cakrawala Abadi Tbk.,PCAR.JK,Pengembangan
+513,LCKM,LCK Global Kedaton Tbk.,LCKM.JK,Pemantauan Khusus
+514,BOSS,Borneo Olah Sarana Sukses Tbk.,BOSS.JK,Pengembangan
+515,HELI,Jaya Trishindo Tbk.,HELI.JK,Pengembangan
+516,JSKY,Sky Energy Indonesia Tbk.,JSKY.JK,Pemantauan Khusus
+517,INPS,Indah Prakasa Sentosa Tbk.,INPS.JK,Pemantauan Khusus
+518,GHON,Gihon Telekomunikasi Indonesia Tbk,GHON.JK,Pengembangan
+519,DFAM,Dafam Property Indonesia Tbk.,DFAM.JK,Pengembangan
+520,NICK,Charnic Capital Tbk.,NICK.JK,Pengembangan
+521,BTPS,Bank BTPN Syariah Tbk.,BTPS.JK,Utama
+522,SPTO,Surya Pertiwi Tbk.,SPTO.JK,Utama
+523,PRIM,Royal Prima Tbk.,PRIM.JK,Pengembangan
+524,HEAL,Medikaloka Hermina Tbk.,HEAL.JK,Utama
+525,TRUK,Guna Timur Raya Tbk.,TRUK.JK,Pengembangan
+526,PZZA,Sarimelati Kencana Tbk.,PZZA.JK,Pengembangan
+527,TUGU,Asuransi Tugu Pratama Indonesia Tbk,TUGU.JK,Utama
+528,MSIN,MNC Digital Entertainment Tbk.,MSIN.JK,Utama
+529,SWAT,Sriwahana Adityakarta Tbk.,SWAT.JK,Pemantauan Khusus
+530,TNCA,Trimuda Nuansa Citra Tbk.,TNCA.JK,Pengembangan
+531,MAPA,Map Aktif Adiperkasa Tbk.,MAPA.JK,Utama
+532,TCPI,Transcoal Pacific Tbk.,TCPI.JK,Utama
+533,IPCC,Indonesia Kendaraan Terminal Tbk.,IPCC.JK,Utama
+534,RISE,Jaya Sukses Makmur Sentosa Tbk,RISE.JK,Utama
+535,BPTR,Batavia Prosperindo Trans Tbk.,BPTR.JK,Pengembangan
+536,POLL,Pollux Properties Indonesia Tbk.,POLL.JK,Pengembangan
+537,NFCX,NFC Indonesia Tbk.,NFCX.JK,Pengembangan
+538,MGRO,Mahkota Group Tbk.,MGRO.JK,Pengembangan
+539,NUSA,Sinergi Megah Internusa Tbk.,NUSA.JK,Pengembangan
+540,FILM,MD Entertainment Tbk.,FILM.JK,Pengembangan
+541,ANDI,Andira Agro Tbk.,ANDI.JK,Pengembangan
+542,LAND,Trimitra Propertindo Tbk.,LAND.JK,Pengembangan
+543,MOLI,Madusari Murni Indah Tbk.,MOLI.JK,Pengembangan
+544,PANI,Pantai Indah Kapuk Dua Tbk.,PANI.JK,Utama
+545,DIGI,Arkadia Digital Media Tbk.,DIGI.JK,Pemantauan Khusus
+546,CITY,Natura City Developments Tbk.,CITY.JK,Pengembangan
+547,SAPX,Satria Antaran Prima Tbk.,SAPX.JK,Pengembangan
+548,SURE,Super Energy Tbk.,SURE.JK,Pengembangan
+549,HKMU,HK Metals Utama Tbk.,HKMU.JK,Pemantauan Khusus
+550,MPRO,Maha Properti Indonesia Tbk.,MPRO.JK,Pengembangan
+551,GOOD,Garudafood Putra Putri Jaya Tbk.,GOOD.JK,Utama
+552,SKRN,Superkrane Mitra Utama Tbk.,SKRN.JK,Pengembangan
+553,YELO,Yelooo Integra Datanet Tbk.,YELO.JK,Pengembangan
+554,CAKK,Cahayaputra Asa Keramik Tbk.,CAKK.JK,Pengembangan
+555,SATU,Kota Satu Properti Tbk.,SATU.JK,Pengembangan
+556,SOSS,ALSOK Indonesia Services Tbk.,SOSS.JK,Pengembangan
+557,DEAL,Dewata Freightinternational Tbk.,DEAL.JK,Pemantauan Khusus
+558,POLA,Pool Advista Finance Tbk.,POLA.JK,Pengembangan
+559,DIVA,Distribusi Voucher Nusantara Tbk,DIVA.JK,Pengembangan
+560,LUCK,Sentral Mitra Informatika Tbk.,LUCK.JK,Pengembangan
+561,URBN,Urban Jakarta Propertindo Tbk.,URBN.JK,Pengembangan
+562,SOTS,Satria Mega Kencana Tbk.,SOTS.JK,Pengembangan
+563,ZONE,Mega Perintis Tbk.,ZONE.JK,Pengembangan
+564,PEHA,Phapros Tbk.,PEHA.JK,Pengembangan
+565,FOOD,Sentra Food Indonesia Tbk.,FOOD.JK,Pemantauan Khusus
+566,BEEF,Estika Tata Tiara Tbk.,BEEF.JK,Pengembangan
+567,POLI,Pollux Hotels Group Tbk.,POLI.JK,Pengembangan
+568,CLAY,Citra Putra Realty Tbk.,CLAY.JK,Pengembangan
+569,NATO,Olympus Strategic Indonesia Tbk,NATO.JK,Pengembangan
+570,JAYA,Armada Berjaya Trans Tbk.,JAYA.JK,Pengembangan
+571,COCO,Wahana Interfood Nusantara Tbk,COCO.JK,Pengembangan
+572,MTPS,Meta Epsi Tbk.,MTPS.JK,Pemantauan Khusus
+573,CPRI,Capri Nusa Satu Properti Tbk.,CPRI.JK,Pengembangan
+574,HRME,Menteng Heritage Realty Tbk.,HRME.JK,Pengembangan
+575,POSA,Bliss Properti Indonesia Tbk.,POSA.JK,Pemantauan Khusus
+576,JAST,Jasnita Telekomindo Tbk.,JAST.JK,Pengembangan
+577,FITT,Hotel Fitra International Tbk.,FITT.JK,Pengembangan
+578,BOLA,Bali Bintang Sejahtera Tbk.,BOLA.JK,Utama
+579,CCSI,Communication Cable Systems Indonesia Tbk.,CCSI.JK,Pengembangan
+580,SFAN,Surya Fajar Capital Tbk.,SFAN.JK,Pengembangan
+581,POLU,Golden Flower Tbk.,POLU.JK,Pengembangan
+582,KJEN,Krida Jaringan Nusantara Tbk.,KJEN.JK,Pengembangan
+583,KAYU,Darmi Bersaudara Tbk.,KAYU.JK,Pemantauan Khusus
+584,ITIC,Indonesian Tobacco Tbk.,ITIC.JK,Pengembangan
+585,PAMG,Bima Sakti Pertiwi Tbk.,PAMG.JK,Pengembangan
+586,IPTV,MNC Vision Networks Tbk.,IPTV.JK,Pengembangan
+587,BLUE,Berkah Prima Perkasa Tbk.,BLUE.JK,Pengembangan
+588,EAST,Eastparc Hotel Tbk.,EAST.JK,Pengembangan
+589,LIFE,MSIG Life Insurance Indonesia Tbk.,LIFE.JK,Pengembangan
+590,FUJI,Fuji Finance Indonesia Tbk.,FUJI.JK,Pengembangan
+591,KOTA,DMS Propertindo Tbk.,KOTA.JK,Utama
+592,INOV,Inocycle Technology Group Tbk.,INOV.JK,Pengembangan
+593,ARKA,Arkha Jayanti Persada Tbk.,ARKA.JK,Pengembangan
+594,SMKL,Satyamitra Kemas Lestari Tbk.,SMKL.JK,Pengembangan
+595,HDIT,Hensel Davest Indonesia Tbk.,HDIT.JK,Pengembangan
+596,KEEN,Kencana Energi Lestari Tbk.,KEEN.JK,Utama
+597,BAPI,Bhakti Agung Propertindo Tbk.,BAPI.JK,Pengembangan
+598,TFAS,Telefast Indonesia Tbk.,TFAS.JK,Pengembangan
+599,GGRP,Gunung Raja Paksi Tbk.,GGRP.JK,Pengembangan
+600,OPMS,Optima Prima Metal Sinergi Tbk,OPMS.JK,Pengembangan
+601,NZIA,Nusantara Almazia Tbk.,NZIA.JK,Pengembangan
+602,SLIS,Gaya Abadi Sempurna Tbk.,SLIS.JK,Pengembangan
+603,PURE,Trinitan Metals and Minerals Tbk,PURE.JK,Pemantauan Khusus
+604,IRRA,Itama Ranoraya Tbk.,IRRA.JK,Pengembangan
+605,DMMX,Digital Mediatama Maxima Tbk.,DMMX.JK,Pengembangan
+606,SINI,Singaraja Putra Tbk.,SINI.JK,Pengembangan
+607,WOWS,Ginting Jaya Energi Tbk.,WOWS.JK,Pengembangan
+608,ESIP,Sinergi Inti Plastindo Tbk.,ESIP.JK,Pengembangan
+609,TEBE,Dana Brata Luhur Tbk.,TEBE.JK,Utama
+610,KEJU,Mulia Boga Raya Tbk.,KEJU.JK,Utama
+611,PSGO,Palma Serasih Tbk.,PSGO.JK,Utama
+612,AGAR,Asia Sejahtera Mina Tbk.,AGAR.JK,Pengembangan
+613,IFSH,Ifishdeco Tbk.,IFSH.JK,Pengembangan
+614,REAL,Repower Asia Indonesia Tbk.,REAL.JK,Pengembangan
+615,IFII,Indonesia Fibreboard Industry Tbk,IFII.JK,Pengembangan
+616,PMJS,Putra Mandiri Jembar Tbk.,PMJS.JK,Pengembangan
+617,UCID,Uni-Charm Indonesia Tbk.,UCID.JK,Utama
+618,GLVA,Galva Technologies Tbk.,GLVA.JK,Pengembangan
+619,PGJO,Bahtera Bumi Raya Tbk.,PGJO.JK,Akselerasi
+620,AMAR,Bank Amar Indonesia Tbk.,AMAR.JK,Utama
+621,CSRA,Cisadane Sawit Raya Tbk.,CSRA.JK,Utama
+622,INDO,Royalindo Investa Wijaya Tbk.,INDO.JK,Pengembangan
+623,AMOR,Ashmore Asset Management Indonesia Tbk.,AMOR.JK,Pengembangan
+624,TRIN,Perintis Triniti Properti Tbk.,TRIN.JK,Pengembangan
+625,DMND,Diamond Food Indonesia Tbk.,DMND.JK,Utama
+626,PURA,Putra Rajawali Kencana Tbk.,PURA.JK,Pengembangan
+627,PTPW,Pratama Widya Tbk.,PTPW.JK,Pengembangan
+628,TAMA,Lancartama Sejati Tbk.,TAMA.JK,Pemantauan Khusus
+629,IKAN,Era Mandiri Cemerlang Tbk.,IKAN.JK,Pengembangan
+630,SAMF,Saraswanti Anugerah Makmur Tbk,SAMF.JK,Utama
+631,KBAG,Karya Bersama Anugerah Tbk.,KBAG.JK,Pengembangan
+632,CBMF,Cahaya Bintang Medan Tbk.,CBMF.JK,Pengembangan
+633,RONY,Aracord Nusantara Group Tbk.,RONY.JK,Pengembangan
+634,CSMI,Cipta Selera Murni Tbk.,CSMI.JK,Pengembangan
+635,BBSS,Bumi Benowo Sukses Sejahtera Tbk,BBSS.JK,Pengembangan
+636,BHAT,Bhakti Multi Artha Tbk.,BHAT.JK,Pengembangan
+637,CASH,Cashlez Worldwide Indonesia Tbk.,CASH.JK,Akselerasi
+638,TECH,Indosterling Technomedia Tbk.,TECH.JK,Pengembangan
+639,EPAC,Megalestari Epack Sentosaraya Tbk.,EPAC.JK,Pengembangan
+640,UANG,Pakuan Tbk.,UANG.JK,Pengembangan
+641,PGUN,Pradiksi Gunatama Tbk.,PGUN.JK,Utama
+642,SOFA,Solusi Environment Asia Tbk.,SOFA.JK,Akselerasi
+643,PPGL,Prima Globalindo Logistik Tbk.,PPGL.JK,Akselerasi
+644,SGER,Sumber Global Energy Tbk.,SGER.JK,Utama
+645,TRJA,Transkon Jaya Tbk.,TRJA.JK,Pengembangan
+646,PNGO,AEP Pinago Plantations Tbk.,PNGO.JK,Pengembangan
+647,SCNP,Selaras Citra Nusantara Perkasa Tbk,SCNP.JK,Pengembangan
+648,BBSI,Krom Bank Indonesia Tbk.,BBSI.JK,Pengembangan
+649,KMDS,Kurniamitra Duta Sentosa Tbk.,KMDS.JK,Pengembangan
+650,PURI,Puri Global Sukses Tbk.,PURI.JK,Pengembangan
+651,SOHO,Soho Global Health Tbk.,SOHO.JK,Pengembangan
+652,HOMI,Grand House Mulia Tbk.,HOMI.JK,Pengembangan
+653,ROCK,Rockfields Properti Indonesia Tbk.,ROCK.JK,Pengembangan
+654,ENZO,Morenzo Abadi Perkasa Tbk.,ENZO.JK,Pengembangan
+655,PLAN,Planet Properindo Jaya Tbk.,PLAN.JK,Akselerasi
+656,PTDU,Djasa Ubersakti Tbk.,PTDU.JK,Pemantauan Khusus
+657,ATAP,Trimitra Prawara Goldland Tbk.,ATAP.JK,Pengembangan
+658,VICI,Victoria Care Indonesia Tbk.,VICI.JK,Pengembangan
+659,PMMP,Panca Mitra Multiperdana Tbk.,PMMP.JK,Pemantauan Khusus
+660,BANK,Bank Aladin Syariah Tbk.,BANK.JK,Pengembangan
+661,WMUU,Widodo Makmur Unggas Tbk.,WMUU.JK,Pengembangan
+662,EDGE,Indointernet Tbk.,EDGE.JK,Pengembangan
+663,UNIQ,Ulima Nitra Tbk.,UNIQ.JK,Pengembangan
+664,BEBS,Berkah Beton Sadaya Tbk.,BEBS.JK,Pengembangan
+665,SNLK,Sunter Lakeside Hotel Tbk.,SNLK.JK,Pengembangan
+666,ZYRX,Zyrexindo Mandiri Buana Tbk.,ZYRX.JK,Pengembangan
+667,LFLO,Imago Mulia Persada Tbk.,LFLO.JK,Akselerasi
+668,FIMP,Fimperkasa Utama Tbk.,FIMP.JK,Akselerasi
+669,TAPG,Triputra Agro Persada Tbk.,TAPG.JK,Utama
+670,NPGF,Nusa Palapa Gemilang Tbk.,NPGF.JK,Pengembangan
+671,LUCY,Lima Dua Lima Tiga Tbk.,LUCY.JK,Akselerasi
+672,ADCP,Adhi Commuter Properti Tbk.,ADCP.JK,Pengembangan
+673,HOPE,Harapan Duta Pertiwi Tbk.,HOPE.JK,Pengembangan
+674,MGLV,NexAI Digital Infrastruktur Tbk,MGLV.JK,Akselerasi
+675,TRUE,Triniti Dinamik Tbk.,TRUE.JK,Pengembangan
+676,LABA,Green Power Group Tbk.,LABA.JK,Pengembangan
+677,ARCI,Archi Indonesia Tbk.,ARCI.JK,Utama
+678,IPAC,Era Graharealty Tbk.,IPAC.JK,Akselerasi
+679,MASB,Bank Multiarta Sentosa Tbk.,MASB.JK,Utama
+680,BMHS,Bundamedik Tbk.,BMHS.JK,Utama
+681,FLMC,Falmaco Nonwoven Industri Tbk.,FLMC.JK,Akselerasi
+682,NICL,PAM Mineral Tbk.,NICL.JK,Utama
+683,UVCR,Trimegah Karya Pratama Tbk.,UVCR.JK,Pengembangan
+684,BUKA,Bukalapak.com Tbk.,BUKA.JK,Pengembangan
+685,HAIS,Hasnur Internasional Shipping Tbk,HAIS.JK,Pengembangan
+686,OILS,Indo Oil Perkasa Tbk.,OILS.JK,Pengembangan
+687,GPSO,Geoprima Solusi Tbk.,GPSO.JK,Pengembangan
+688,MCOL,Prima Andalan Mandiri Tbk.,MCOL.JK,Utama
+689,RSGK,Kedoya Adyaraya Tbk.,RSGK.JK,Pengembangan
+690,RUNS,Global Sukses Solusi Tbk.,RUNS.JK,Akselerasi
+691,SBMA,Surya Biru Murni Acetylene Tbk,SBMA.JK,Pengembangan
+692,CMNT,Cemindo Gemilang Tbk.,CMNT.JK,Pengembangan
+693,GTSI,GTS Internasional Tbk.,GTSI.JK,Pengembangan
+694,IDEA,Idea Indonesia Akademi Tbk.,IDEA.JK,Akselerasi
+695,KUAS,Ace Oldfields Tbk.,KUAS.JK,Pengembangan
+696,BOBA,Formosa Ingredient Factory Tbk,BOBA.JK,Pengembangan
+697,MTEL,Dayamitra Telekomunikasi Tbk.,MTEL.JK,Utama
+698,DEPO,Caturkarda Depo Bangunan Tbk.,DEPO.JK,Pengembangan
+699,BINO,Perma Plasindo Tbk.,BINO.JK,Pengembangan
+700,CMRY,Cisarua Mountain Dairy Tbk.,CMRY.JK,Utama
+701,WGSH,Wira Global Solusi Tbk.,WGSH.JK,Akselerasi
+702,TAYS,Jaya Swarasa Agung Tbk.,TAYS.JK,Pengembangan
+703,ADMR,Alamtri Minerals Indonesia Tbk,ADMR.JK,Utama
+704,SEMA,Semacom Integrated Tbk.,SEMA.JK,Pengembangan
+705,ASLC,Autopedia Sukses Lestari Tbk.,ASLC.JK,Pengembangan
+706,NETV,MDTV Media Technologies Tbk.,NETV.JK,Pengembangan
+707,BAUT,Mitra Angkasa Sejahtera Tbk.,BAUT.JK,Pengembangan
+708,ENAK,Champ Resto Indonesia Tbk.,ENAK.JK,Pengembangan
+709,NTBK,Nusatama Berkah Tbk.,NTBK.JK,Pengembangan
+710,SMKM,Sumber Mas Konstruksi Tbk.,SMKM.JK,Akselerasi
+711,STAA,Sumber Tani Agung Resources Tbk,STAA.JK,Utama
+712,NANO,Nanotech Indonesia Global Tbk.,NANO.JK,Akselerasi
+713,BIKE,Bhineka Inovasi Ketahanan Energi Tbk,BIKE.JK,Pengembangan
+714,WIRG,WIR ASIA Tbk.,WIRG.JK,Pengembangan
+715,SICO,Sigma Energy Compressindo Tbk.,SICO.JK,Pengembangan
+716,GOTO,GoTo Gojek Tokopedia Tbk.,GOTO.JK,Pengembangan
+717,TLDN,Teladan Prima Agro Tbk.,TLDN.JK,Utama
+718,MTMH,Murni Sadar Tbk.,MTMH.JK,Pengembangan
+719,WINR,Winner Nusantara Jaya Tbk.,WINR.JK,Pengembangan
+720,IBOS,Indo Boga Sukses Tbk.,IBOS.JK,Akselerasi
+721,OLIV,Atlas Nexus Group Tbk.,OLIV.JK,Akselerasi
+722,ASHA,Cilacap Samudera Fishing Industry Tbk,ASHA.JK,Pengembangan
+723,SWID,Saraswanti Indoland Development Tbk,SWID.JK,Pengembangan
+724,TRGU,Cerestar Indonesia Tbk.,TRGU.JK,Pengembangan
+725,ARKO,Arkora Hydro Tbk.,ARKO.JK,Pengembangan
+726,CHEM,Chemstar Indonesia Tbk.,CHEM.JK,Pengembangan
+727,DEWI,Dewi Shri Farmindo Tbk.,DEWI.JK,Pengembangan
+728,AXIO,Tera Data Indonusa Tbk.,AXIO.JK,Pengembangan
+729,KRYA,Bangun Karya Perkasa Jaya Tbk.,KRYA.JK,Pengembangan
+730,HATM,Habco Trans Maritima Tbk.,HATM.JK,Utama
+731,RCCC,Utama Radar Cahaya Tbk.,RCCC.JK,Akselerasi
+732,GULA,Aman Agrindo Tbk.,GULA.JK,Pengembangan
+733,JARR,Jhonlin Agro Raya Tbk.,JARR.JK,Utama
+734,AMMS,Agung Menjangan Mas Tbk.,AMMS.JK,Akselerasi
+735,RAFI,Sari Kreasi Boga Tbk.,RAFI.JK,Pengembangan
+736,KKES,Kusuma Kemindo Sentosa Tbk.,KKES.JK,Pengembangan
+737,ELPI,Pelayaran Nasional Ekalya Purnamasari Tbk,ELPI.JK,Utama
+738,EURO,Estee Gold Feet Tbk.,EURO.JK,Akselerasi
+739,KLIN,Klinko Karya Imaji Tbk.,KLIN.JK,Akselerasi
+740,TOOL,Rohartindo Nusantara Luas Tbk.,TOOL.JK,Pengembangan
+741,BUAH,Segar Kumala Indonesia Tbk.,BUAH.JK,Pengembangan
+742,CRAB,Toba Surimi Industries Tbk.,CRAB.JK,Pengembangan
+743,MEDS,Hetzer Medical Indonesia Tbk.,MEDS.JK,Pengembangan
+744,COAL,Black Diamond Resources Tbk.,COAL.JK,Pemantauan Khusus
+745,PRAY,Famon Awal Bros Sedaya Tbk.,PRAY.JK,Utama
+746,CBUT,Citra Borneo Utama Tbk.,CBUT.JK,Utama
+747,BELI,Global Digital Niaga Tbk.,BELI.JK,Pengembangan
+748,MKTR,Menthobi Karyatama Raya Tbk.,MKTR.JK,Utama
+749,OMED,Jayamas Medica Industri Tbk.,OMED.JK,Utama
+750,BSBK,Wulandari Bangun Laksana Tbk.,BSBK.JK,Pengembangan
+751,PDPP,Primadaya Plastisindo Tbk.,PDPP.JK,Pengembangan
+752,KDTN,Puri Sentul Permai Tbk.,KDTN.JK,Pengembangan
+753,ZATA,Bersama Zatta Jaya Tbk.,ZATA.JK,Pengembangan
+754,NINE,Techno9 Indonesia Tbk.,NINE.JK,Akselerasi
+755,MMIX,Multi Medika Internasional Tbk,MMIX.JK,Pengembangan
+756,PADA,Personel Alih Daya Tbk.,PADA.JK,Pengembangan
+757,ISAP,Isra Presisi Indonesia Tbk.,ISAP.JK,Akselerasi
+758,VTNY,Venteny Fortuna International Tbk,VTNY.JK,Pengembangan
+759,SOUL,Mitra Tirta Buwana Tbk.,SOUL.JK,Akselerasi
+760,ELIT,Data Sinergitama Jaya Tbk.,ELIT.JK,Pengembangan
+761,BEER,Jobubu Jarum Minahasa Tbk.,BEER.JK,Pengembangan
+762,CBPE,Citra Buana Prasida Tbk.,CBPE.JK,Pengembangan
+763,SUNI,Sunindo Pratama Tbk.,SUNI.JK,Utama
+764,CBRE,Cakra Buana Resources Energi Tbk,CBRE.JK,Pemantauan Khusus
+765,WINE,Hatten Bali Tbk.,WINE.JK,Pengembangan
+766,BMBL,Lavender Bina Cendikia Tbk.,BMBL.JK,Akselerasi
+767,PEVE,Penta Valent Tbk.,PEVE.JK,Pengembangan
+768,LAJU,Jasa Berdikari Logistics Tbk.,LAJU.JK,Pengembangan
+769,FWCT,Wijaya Cahaya Timber Tbk.,FWCT.JK,Pengembangan
+770,NAYZ,Hassana Boga Sejahtera Tbk.,NAYZ.JK,Akselerasi
+771,IRSX,Folago Global Nusantara Tbk.,IRSX.JK,Pengembangan
+772,PACK,Abadi Nusantara Hijau Investama Tbk,PACK.JK,Akselerasi
+773,VAST,Vastland Indonesia Tbk.,VAST.JK,Pengembangan
+774,CHIP,Pelita Teknologi Global Tbk.,CHIP.JK,Akselerasi
+775,HALO,Haloni Jane Tbk.,HALO.JK,Pengembangan
+776,KING,Hoffmen Cleanindo Tbk.,KING.JK,Akselerasi
+777,PGEO,Pertamina Geothermal Energy Tbk,PGEO.JK,Utama
+778,FUTR,Futura Energi Global Tbk.,FUTR.JK,Pengembangan
+779,HILL,Hillcon Tbk.,HILL.JK,Pemantauan Khusus
+780,BDKR,Berdikari Pondasi Perkasa Tbk.,BDKR.JK,Pengembangan
+781,PTMP,Mitra Pack Tbk.,PTMP.JK,Pengembangan
+782,SAGE,Saptausaha Gemilangindah Tbk.,SAGE.JK,Pengembangan
+783,TRON,Teknologi Karya Digital Nusa Tbk.,TRON.JK,Pengembangan
+784,CUAN,Petrindo Jaya Kreasi Tbk.,CUAN.JK,Utama
+785,NSSS,Nusantara Sawit Sejahtera Tbk.,NSSS.JK,Pengembangan
+786,GTRA,Grahaprima Suksesmandiri Tbk.,GTRA.JK,Pengembangan
+787,HAJJ,Arsy Buana Travelindo Tbk.,HAJJ.JK,Akselerasi
+788,JATI,Informasi Teknologi Indonesia Tbk.,JATI.JK,Pengembangan
+789,TYRE,King Tire Indonesia Tbk.,TYRE.JK,Pengembangan
+790,MPXL,MPX Logistics International Tbk,MPXL.JK,Pengembangan
+791,SMIL,Sarana Mitra Luas Tbk.,SMIL.JK,Pengembangan
+792,KLAS,Pelayaran Kurnia Lautan Semesta Tbk,KLAS.JK,Pengembangan
+793,MAXI,Maxindo Karya Anugerah Tbk.,MAXI.JK,Pengembangan
+794,VKTR,VKTR Teknologi Mobilitas Tbk.,VKTR.JK,Pengembangan
+795,RELF,Graha Mitra Asia Tbk.,RELF.JK,Akselerasi
+796,AMMN,Amman Mineral Internasional Tbk.,AMMN.JK,Utama
+797,CRSN,Carsurin Tbk.,CRSN.JK,Pengembangan
+798,GRPM,Graha Prima Mentari Tbk.,GRPM.JK,Akselerasi
+799,WIDI,Widiant Jaya Krenindo Tbk.,WIDI.JK,Akselerasi
+800,TGUK,Platinum Wahab Nusantara Tbk.,TGUK.JK,Pengembangan
+801,INET,Sinergi Inti Andalan Prima Tbk,INET.JK,Pengembangan
+802,MAHA,Mandiri Herindo Adiperkasa Tbk,MAHA.JK,Utama
+803,RMKO,Royaltama Mulia Kontraktorindo Tbk.,RMKO.JK,Pengembangan
+804,CNMA,Nusantara Sejahtera Raya Tbk.,CNMA.JK,Utama
+805,FOLK,Multi Garam Utama Tbk.,FOLK.JK,Pengembangan
+806,HBAT,Minahasa Membangun Hebat Tbk.,HBAT.JK,Akselerasi
+807,GRIA,Ingria Pratama Capitalindo Tbk,GRIA.JK,Pengembangan
+808,PPRI,Paperocks Indonesia Tbk.,PPRI.JK,Pengembangan
+809,ERAL,Sinar Eka Selaras Tbk.,ERAL.JK,Utama
+810,CYBR,ITSEC Asia Tbk.,CYBR.JK,Pengembangan
+811,MUTU,Mutuagung Lestari Tbk.,MUTU.JK,Pengembangan
+812,LMAX,Lupromax Pelumas Indonesia Tbk,LMAX.JK,Akselerasi
+813,HUMI,Humpuss Maritim Internasional Tbk,HUMI.JK,Pengembangan
+814,MSIE,Multisarana Intan Eduka Tbk.,MSIE.JK,Akselerasi
+815,RSCH,Charlie Hospital Semarang Tbk.,RSCH.JK,Pengembangan
+816,BABY,Multitrend Indo Tbk.,BABY.JK,Pengembangan
+817,AEGS,Anugerah Spareparts Sejahtera Tbk.,AEGS.JK,Akselerasi
+818,IOTF,Sumber Sinergi Makmur Tbk.,IOTF.JK,Pengembangan
+819,KOCI,Kokoh Exa Nusantara Tbk.,KOCI.JK,Pengembangan
+820,PTPS,Pulau Subur Tbk.,PTPS.JK,Pengembangan
+821,BREN,Barito Renewables Energy Tbk.,BREN.JK,Utama
+822,STRK,Lovina Beach Brewery Tbk.,STRK.JK,Pengembangan
+823,KOKA,Koka Indonesia Tbk.,KOKA.JK,Pengembangan
+824,LOPI,Logisticsplus International Tbk,LOPI.JK,Akselerasi
+825,UDNG,Agro Bahari Nusantara Tbk.,UDNG.JK,Akselerasi
+826,RGAS,Kian Santang Muliatama Tbk.,RGAS.JK,Pengembangan
+827,MSTI,Mastersystem Infotama Tbk.,MSTI.JK,Utama
+828,IKPM,Ikapharmindo Putramas Tbk.,IKPM.JK,Pengembangan
+829,AYAM,Janu Putra Sejahtera Tbk.,AYAM.JK,Pengembangan
+830,SURI,Maja Agung Latexindo Tbk.,SURI.JK,Pengembangan
+831,ASLI,Asri Karya Lestari Tbk.,ASLI.JK,Pengembangan
+832,GRPH,Griptha Putra Persada Tbk.,GRPH.JK,Pengembangan
+833,SMGA,Sumber Mineral Global Abadi Tbk,SMGA.JK,Pengembangan
+834,UNTD,Terang Dunia Internusa Tbk.,UNTD.JK,Pengembangan
+835,TOSK,Topindo Solusi Komunika Tbk.,TOSK.JK,Pengembangan
+836,MPIX,Mitra Pedagang Indonesia Tbk.,MPIX.JK,Pengembangan
+837,ALII,Ancara Logistics Indonesia Tbk,ALII.JK,Utama
+838,MKAP,Multikarya Asia Pasifik Raya Tbk,MKAP.JK,Pengembangan
+839,MEJA,Harta Djaya Karya Tbk.,MEJA.JK,Akselerasi
+840,LIVE,Homeco Victoria Makmur Tbk.,LIVE.JK,Pengembangan
+841,HYGN,Ecocare Indo Pasifik Tbk.,HYGN.JK,Pengembangan
+842,BAIK,Bersama Mencapai Puncak Tbk.,BAIK.JK,Pengembangan
+843,VISI,Satu Visi Putra Tbk.,VISI.JK,Pengembangan
+844,AREA,Dunia Virtual Online Tbk.,AREA.JK,Pengembangan
+845,MHKI,Multi Hanna Kreasindo Tbk.,MHKI.JK,Pengembangan
+846,ATLA,Atlantis Subsea Indonesia Tbk.,ATLA.JK,Pengembangan
+847,DATA,Remala Abadi Tbk.,DATA.JK,Pengembangan
+848,SOLA,Xolare RCR Energy Tbk.,SOLA.JK,Pengembangan
+849,BATR,Benteng Api Technic Tbk.,BATR.JK,Pengembangan
+850,SPRE,Soraya Berjaya Indonesia Tbk.,SPRE.JK,Akselerasi
+851,PART,Cipta Perdana Lancar Tbk.,PART.JK,Pengembangan
+852,GOLF,Intra Golflink Resorts Tbk.,GOLF.JK,Utama
+853,ISEA,Indo American Seafoods Tbk.,ISEA.JK,Pengembangan
+854,BLES,Superior Prima Sukses Tbk.,BLES.JK,Pengembangan
+855,GUNA,Gunanusa Eramandiri Tbk.,GUNA.JK,Pengembangan
+856,LABS,UBC Medical Indonesia Tbk.,LABS.JK,Pengembangan
+857,DOSS,Global Sukses Digital Tbk.,DOSS.JK,Pengembangan
+858,NEST,Esta Indonesia Tbk.,NEST.JK,Pengembangan
+859,PTMR,Master Print Tbk.,PTMR.JK,Pengembangan
+860,VERN,Verona Indah Pictures Tbk.,VERN.JK,Pengembangan
+861,DAAZ,Daaz Bara Lestari Tbk.,DAAZ.JK,Utama
+862,BOAT,Newport Marine Services Tbk.,BOAT.JK,Pengembangan
+863,NAIK,Adiwarna Anugerah Abadi Tbk.,NAIK.JK,Pengembangan
+864,AADI,Adaro Andalan Indonesia Tbk.,AADI.JK,Utama
+865,MDIY,Daya Intiguna Yasa Tbk.,MDIY.JK,Utama
+866,KSIX,Kentanix Supra International Tbk,KSIX.JK,Pengembangan
+867,RATU,Raharja Energi Cepu Tbk.,RATU.JK,Utama
+868,YOII,Asuransi Digital Bersama Tbk.,YOII.JK,Pengembangan
+869,HGII,Hero Global Investment Tbk.,HGII.JK,Pengembangan
+870,BRRC,Raja Roti Cemerlang Tbk.,BRRC.JK,Pengembangan
+871,DGWG,Delta Giri Wacana Tbk.,DGWG.JK,Utama
+872,CBDK,Bangun Kosambi Sukses Tbk.,CBDK.JK,Utama
+873,OBAT,Brigit Biofarmaka Teknologi Tbk,OBAT.JK,Pengembangan
+874,MINE,Sinar Terang Mandiri Tbk.,MINE.JK,Pengembangan
+875,ASPR,Asia Pramulia Tbk.,ASPR.JK,Pengembangan
+876,PSAT,Pancaran Samudera Transport Tbk,PSAT.JK,Pengembangan
+877,COIN,Indokripto Koin Semesta Tbk.,COIN.JK,Pengembangan
+878,CDIA,Chandra Daya Investasi Tbk.,CDIA.JK,Pengembangan
+879,BLOG,Trimitra Trans Persada Tbk.,BLOG.JK,Utama
+880,MERI,Merry Riana Edukasi Tbk.,MERI.JK,Pengembangan
+881,KAQI,Jantra Grupo Indonesia Tbk.,KAQI.JK,Pengembangan
+882,YUPI,Yupi Indo Jelly Gum Tbk.,YUPI.JK,Utama
+883,FORE,Fore Kopi Indonesia Tbk.,FORE.JK,Pengembangan
+884,MDLA,Medela Potentia Tbk.,MDLA.JK,Utama
+885,DKHH,Cipta Sarana Medika Tbk.,DKHH.JK,Pengembangan
+886,AYLS,Arkayana Lestari Grup Tbk.,AYLS.JK,Pengembangan
+887,DADA,Diamond Citra Propertindo Tbk.,DADA.JK,Pengembangan
+888,ASPI,Andalan Sakti Primaindo Tbk.,ASPI.JK,Pengembangan
+889,ESTA,Esta Multi Usaha Tbk.,ESTA.JK,Pengembangan
+890,BESS,Batulicin Nusantara Maritim Tbk.,BESS.JK,Pengembangan
+891,AMAN,Makmur Berkah Amanda Tbk.,AMAN.JK,Pengembangan
+892,CARE,Metro Healthcare Indonesia Tbk,CARE.JK,Pengembangan
+893,PIPA,Oxala Energy International Tbk,PIPA.JK,Pengembangan
+894,NCKL,Trimegah Bangun Persada Tbk.,NCKL.JK,Utama
+895,MENN,Menn Teknologi Indonesia Tbk.,MENN.JK,Pemantauan Khusus
+896,AWAN,Era Digital Media Tbk.,AWAN.JK,Pengembangan
+897,MBMA,Merdeka Battery Materials Tbk.,MBMA.JK,
+898,RAAM,Tripar Multivision Plus Tbk.,RAAM.JK,Pengembangan
+899,DOOH,Era Media Sejahtera Tbk.,DOOH.JK,Pengembangan
+900,CGAS,Citra Nusantara Gemilang Tbk.,CGAS.JK,Pengembangan
+901,NICE,Adhi Kartiko Pratama Tbk.,NICE.JK,Pengembangan
+902,MSJA,Multi Spunindo Jaya Tbk.,MSJA.JK,Pengembangan
+903,SMLE,Sinergi Multi Lestarindo Tbk.,SMLE.JK,Pengembangan
+904,ACRO,Samcro Hyosung Adilestari Tbk.,ACRO.JK,Pengembangan
+905,MANG,Manggung Polahraya Tbk.,MANG.JK,Akselerasi
+906,WIFI,Solusi Sinergi Digital Tbk.,WIFI.JK,Pengembangan
+907,FAPA,FAP Agri Tbk.,FAPA.JK,Pengembangan
+908,DCII,DCI Indonesia Tbk.,DCII.JK,Pengembangan
+909,KETR,Ketrosden Triasmitra Tbk.,KETR.JK,Pengembangan
+910,DGNS,Diagnos Laboratorium Utama Tbk,DGNS.JK,Pengembangan
+911,UFOE,Damai Sejahtera Abadi Tbk.,UFOE.JK,Pengembangan
+912,CHEK,Diastika Biotekindo Tbk.,CHEK.JK,Pengembangan
+913,PMUI,Prima Multi Usaha Indonesia Tbk,PMUI.JK,Pengembangan
+914,EMAS,Merdeka Gold Resources Tbk.,EMAS.JK,Pengembangan
+915,PJHB,Pelayaran Jaya Hidup Baru Tbk.,PJHB.JK,Pengembangan
+916,RLCO,Abadi Lestari Indonesia Tbk.,RLCO.JK,Pengembangan
+917,SUPA,Super Bank Indonesia Tbk.,SUPA.JK,Pengembangan
+918,WBSA,BSA Logistics Indonesia Tbk.,WBSA.JK,Pengembangan
+919,JECX,Nitrasanata Dharma Tbk.,JECX.JK,Utama
+920,JELI,Niramas Utama Tbk.,JELI.JK,Pengembangan
+921,EMMI,Esa Medika Mandiri Tbk.,EMMI.JK,Pengembangan
+922,BACH,Bach Multi Global Tbk.,BACH.JK,Utama
+923,PRDL,Prodia Diagnostic Line Tbk.,PRDL.JK,Pengembangan
+924,RANS,Rans Entertainmen Indonesia Tbk,RANS.JK,Pengembangan
+925,WMPP,Widodo Makmur Perkasa Tbk.,WMPP.JK,Pengembangan
+926,RMKE,RMK Energy Tbk.,RMKE.JK,Utama
+927,OBMD,OBM Drilchem Tbk.,OBMD.JK,Pengembangan
+928,AVIA,Avia Avian Tbk.,AVIA.JK,Utama
+929,IPPE,Indo Pureco Pratama Tbk.,IPPE.JK,Pengembangan
+930,NASI,Wahana Inti Makmur Tbk.,NASI.JK,Pengembangan
+931,BSML,Bintang Samudera Mandiri Lines Tbk,BSML.JK,Pengembangan
+932,DRMA,Dharma Polimetal Tbk.,DRMA.JK,Utama
+933,ADMF,Adira Dinamika Multi Finance Tbk,ADMF.JK,Utama
+934,ADMG,Polychem Indonesia Tbk,ADMG.JK,Pengembangan
+935,ADRO,Alamtri Resources Indonesia Tbk,ADRO.JK,Utama
+936,AGII,Samator Indo Gas Tbk.,AGII.JK,Pengembangan
+937,AGRO,Bank Raya Indonesia Tbk.,AGRO.JK,Pengembangan
+938,AGRS,Bank IBK Indonesia Tbk.,AGRS.JK,Pengembangan
+939,AHAP,Asuransi Harta Aman Pratama Tbk,AHAP.JK,Pengembangan
+940,AIMS,Artha Mahiya Investama Tbk.,AIMS.JK,Pengembangan
+941,PNSE,Pudjiadi & Sons Tbk.,PNSE.JK,Pengembangan
+942,POLY,Asia Pacific Fibers Tbk,POLY.JK,Pemantauan Khusus
+943,POOL,Pool Advista Indonesia Tbk.,POOL.JK,Pengembangan
+944,PPRO,PP Properti Tbk.,PPRO.JK,Pengembangan
