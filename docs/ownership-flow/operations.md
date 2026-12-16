@@ -51,6 +51,20 @@ API / frontend membaca DB (bukan KSEI langsung)
 
 Request user **tidak pernah** menembak KSEI.
 
+Fetch halaman arsip memakai maksimum 3 ronde, masing-masing 5 percobaan,
+dengan jeda 2/4/8/16 detik dan cooldown 60 detik antar ronde. Hanya error
+jaringan dan HTTP 408/425/429/500/502/503/504 yang diulang; 4xx lain langsung
+gagal. Ini tetap satu job di bawah concurrency guard dan advisory lock, bukan
+service restart atau job tambahan. Setelah batas habis error diteruskan melalui
+route ke systemd OnFailure yang sudah terpasang. Timeout route 14 menit tetap
+berlaku; retry ini hanya melindungi fetch halaman arsip, bukan seluruh backfill.
+
+Rollout memerlukan persetujuan deploy terpisah dan pipeline deploy standar;
+jangan merge PR sebelum disetujui karena merge memicu deploy. Tidak perlu ubah
+unit/timer. Rollback dengan revert commit melalui pipeline yang disetujui,
+lalu verifikasi versi aplikasi, timer dan OnFailure. Jangan restart atau tes
+service produksi tanpa persetujuan terpisah.
+
 ---
 
 ## Bootstrap historis manual

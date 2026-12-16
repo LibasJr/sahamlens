@@ -26,6 +26,8 @@ const execFileAsync = promisify(execFile);
 const SOURCE_ID = 'KSEI_HOLDING_COMPOSITION';
 const ARCHIVE_PAGE = 'https://web.ksei.co.id/archive_download/holding_composition';
 const MAX_FETCH_ATTEMPTS = 5;
+const MAX_FETCH_ROUNDS = 3;
+const FETCH_ROUND_COOLDOWN_MS = 60_000;
 const FETCH_TIMEOUT_MS = 30_000;
 const RETRYABLE_HTTP = new Set([408, 425, 429, 500, 502, 503, 504]);
 const LOCK_A = 8147;
@@ -73,34 +75,40 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchArchiveHtml() {
+export async function fetchArchiveHtml({ fetchImpl = fetch, sleepImpl = sleep } = {}) {
   let lastError = null;
 
-  for (let attempt = 1; attempt <= MAX_FETCH_ATTEMPTS; attempt++) {
-    try {
-      const response = await fetch(ARCHIVE_PAGE, {
-        headers: {
-          'user-agent': 'SahamLens Ownership Flow Archive Sync/1.0',
-          accept: 'text/html,application/xhtml+xml',
-        },
-        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
-      });
-
-      if (response.ok) return response.text();
-
-      const error = new Error(`KSEI archive page HTTP ${response.status}`);
-      if (!RETRYABLE_HTTP.has(response.status) || attempt === MAX_FETCH_ATTEMPTS) {
-        throw error;
+  for (let round = 1; round <= MAX_FETCH_ROUNDS; round++) {
+    for (let attempt = 1; attempt <= MAX_FETCH_ATTEMPTS; attempt++) {
+      let response;
+      try {
+        response = await fetchImpl(ARCHIVE_PAGE, {
+          headers: {
+            'user-agent': 'SahamLens Ownership Flow Archive Sync/1.0',
+            accept: 'text/html,application/xhtml+xml',
+          },
+          signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+        });
+      } catch (error) {
+        lastError = error;
       }
-      lastError = error;
-    } catch (error) {
-      lastError = error;
+
+      if (response) {
+        if (response.ok) return response.text();
+        lastError = new Error(`KSEI archive page HTTP ${response.status}`);
+        if (!RETRYABLE_HTTP.has(response.status)) throw lastError;
+      }
       if (attempt === MAX_FETCH_ATTEMPTS) break;
+
+      const waitMs = Math.min(2_000 * 2 ** (attempt - 1), 16_000);
+      console.warn(`KSEI belum bisa dibaca (attempt ${attempt}/${MAX_FETCH_ATTEMPTS}); retry ${waitMs}ms...`);
+      await sleepImpl(waitMs);
     }
 
-    const waitMs = Math.min(2_000 * 2 ** (attempt - 1), 16_000);
-    console.warn(`KSEI belum bisa dibaca (attempt ${attempt}/${MAX_FETCH_ATTEMPTS}); retry ${waitMs}ms...`);
-    await sleep(waitMs);
+    if (round < MAX_FETCH_ROUNDS) {
+      console.warn(`KSEI masih gagal (round ${round}/${MAX_FETCH_ROUNDS}); cooldown ${FETCH_ROUND_COOLDOWN_MS}ms...`);
+      await sleepImpl(FETCH_ROUND_COOLDOWN_MS);
+    }
   }
 
   throw lastError instanceof Error ? lastError : new Error('gagal membaca halaman arsip KSEI');
