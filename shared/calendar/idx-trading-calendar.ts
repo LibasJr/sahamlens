@@ -39,6 +39,27 @@ const IDX_MARKET_HOLIDAYS: Record<string, string> = {
   '2026-12-24': 'Cuti bersama Natal',
   '2026-12-25': 'Hari Natal',
   '2026-12-31': 'Libur Bursa akhir tahun',
+  // BEI Peng-00171/BEI.POP/09-2026 (17 September 2026), lampiran kalender 2027.
+  '2027-01-01': 'Tahun Baru Masehi',
+  '2027-01-05': 'Isra Mikraj Nabi Muhammad SAW',
+  '2027-02-05': 'Cuti bersama Tahun Baru Imlek',
+  '2027-03-08': 'Hari Suci Nyepi',
+  '2027-03-09': 'Cuti bersama Idulfitri',
+  '2027-03-10': 'Idulfitri',
+  '2027-03-11': 'Idulfitri',
+  '2027-03-12': 'Cuti bersama Idulfitri',
+  '2027-03-15': 'Cuti bersama Idulfitri',
+  '2027-03-25': 'Cuti bersama Wafat Yesus Kristus',
+  '2027-03-26': 'Wafat Yesus Kristus',
+  '2027-05-06': 'Kenaikan Yesus Kristus',
+  '2027-05-17': 'Iduladha',
+  '2027-05-18': 'Cuti bersama Iduladha',
+  '2027-05-19': 'Cuti bersama Waisak',
+  '2027-05-20': 'Waisak',
+  '2027-06-01': 'Hari Lahir Pancasila',
+  '2027-08-17': 'Hari Kemerdekaan Republik Indonesia',
+  '2027-12-24': 'Cuti bersama Natal',
+  '2027-12-31': 'Libur Bursa akhir tahun',
 };
 
 function toWibParts(date: Date): { dateKey: string; dayOfWeek: number; hour: number; minute: number; minutes: number } {

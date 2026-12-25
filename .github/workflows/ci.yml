@@ -24,6 +24,20 @@ jobs:
   typecheck-lint-test:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    services:
+      watchdog-fixture:
+        image: postgres:17
+        env:
+          POSTGRES_USER: fixture
+          POSTGRES_PASSWORD: fixture
+          POSTGRES_DB: watchdog_fixture
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,6 +45,10 @@ jobs:
           node-version: '22'
           cache: 'npm'
       - run: npm ci
+      - name: Watchdog calendar and isolated database regression
+        run: node --test scripts/__tests__/idx-watchdog-calendar.node-test.mjs scripts/__tests__/intraday-watchdog.node-test.mjs scripts/__tests__/broker-watchdog.node-test.mjs
+        env:
+          WATCHDOG_FIXTURE_DATABASE_URL: postgresql://fixture:fixture@127.0.0.1:5432/watchdog_fixture
       # SELURUH gerbang statis, bukan tiga. Sebelumnya `verify:prod` merangkai sepuluh
       # pemeriksaan tapi CI hanya menjalankan tiga di antaranya - tujuh sisanya sudah
       # ditulis, sudah lulus, dan tidak menggerbang apa pun. Audit yang tidak dijalankan

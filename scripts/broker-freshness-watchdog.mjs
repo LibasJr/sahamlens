@@ -11,10 +11,10 @@
 //   3. CSV yang menumpuk di data/broker-summary tetapi belum ada di broker_market_daily
 //      (= gejala penjadwal impor mati).
 //
-// Kalender acuan yang dipakai adalah hari bursa (Sen-Jum) waktu Asia/Jakarta, bukan kalender
+// Kalender acuan adalah hari bursa resmi waktu Asia/Jakarta, bukan kalender
 // UTC: antara 17:00-24:00 WIB tanggal UTC masih kemarin, sehingga acuan UTC membuat data
 // tampak sehari lebih segar daripada kenyataannya. Satu hari bursa yang belum masuk
-// dilaporkan sebagai CATATAN (bisa libur bursa); dua hari atau lebih = PERLU TINDAKAN.
+// dilaporkan sebagai CATATAN; dua hari atau lebih = PERLU TINDAKAN.
 //
 // Keluar dengan kode 1 bila data pasar broker basi, sehingga unit systemd memicu jalur
 // peringatan cron yang sudah ada.
@@ -26,6 +26,7 @@ net.setDefaultAutoSelectFamily(false);
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import pg from 'pg';
+import { lastExpectedTradingDay, missingTradingDays } from './idx-watchdog-calendar.mjs';
 
 const MAX_MISSING_TRADING_DAYS = 2; // 2 hari bursa berturut-turut tanpa data = alarm
 const CSV_DIR = path.join(process.cwd(), 'data', 'broker-summary');
@@ -40,9 +41,6 @@ if (!connectionString) {
 
 const toDate = (value) => (value ? new Date(`${value}T00:00:00Z`) : null);
 const isoDate = (date) => date.toISOString().slice(0, 10);
-const isWeekend = (date) => date.getUTCDay() === 0 || date.getUTCDay() === 6;
-const addDays = (date, days) => new Date(date.getTime() + days * 86_400_000);
-
 /** Tanggal "hari ini" menurut kalender pasar: zona waktu Asia/Jakarta. */
 function todayInJakarta() {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -52,23 +50,6 @@ function todayInJakarta() {
     day: '2-digit',
   }).format(new Date());
   return new Date(`${parts}T00:00:00Z`);
-}
-
-/** Hari bursa terakhir yang seharusnya sudah punya data (hari kerja <= hari ini). */
-function lastExpectedTradingDay(today) {
-  let cursor = new Date(today.getTime());
-  for (let guard = 0; guard < 10 && isWeekend(cursor); guard += 1) cursor = addDays(cursor, -1);
-  return cursor;
-}
-
-/** Jumlah hari bursa (Sen-Jum) setelah `from` sampai `to` inklusif. */
-function missingTradingDays(from, to) {
-  if (!from) return null;
-  let count = 0;
-  for (let cursor = addDays(from, 1); cursor.getTime() <= to.getTime(); cursor = addDays(cursor, 1)) {
-    if (!isWeekend(cursor)) count += 1;
-  }
-  return count;
 }
 
 async function pendingCsvDates(latestInDb) {
@@ -112,8 +93,8 @@ try {
   const { files, pending } = await pendingCsvDates(latestMarket);
 
   const today = todayInJakarta();
-  const expected = lastExpectedTradingDay(today);
-  const missing = missingTradingDays(toDate(latestMarket), expected);
+  const expected = toDate(lastExpectedTradingDay(isoDate(today)));
+  const missing = missingTradingDays(latestMarket, isoDate(expected));
   const periodAge = latestPeriod ? Math.round((today.getTime() - toDate(latestPeriod).getTime()) / 86_400_000) : null;
 
   console.log('[broker-watchdog] laporan kesegaran data broker');
@@ -130,7 +111,7 @@ try {
     actions.push(`broker_market_daily tertinggal ${missing} hari bursa (data terakhir ${latestMarket}, acuan ${isoDate(expected)}) - periksa idx-flow-sync dan log HTTP IDX`);
     exitCode = 1;
   } else if (missing === 1) {
-    notes.push(`1 hari bursa (${isoDate(expected)}) belum masuk - wajar bila libur bursa; bila besok tetap tidak masuk, alarm akan berbunyi`);
+    notes.push(`1 hari bursa (${isoDate(expected)}) belum masuk - bila hari bursa berikutnya tetap tidak masuk, alarm akan berbunyi`);
   }
 
   if (pending.length > 0) {
@@ -150,7 +131,7 @@ try {
     for (const line of actions) console.log(`  - ${line}`);
   }
 } catch (error) {
-  console.error('[broker-watchdog] gagal membaca database:', error instanceof Error ? error.message : String(error));
+  console.error('[broker-watchdog] pemeriksaan gagal:', error instanceof Error ? error.message : String(error));
   exitCode = 2;
 } finally {
   await client.end().catch(() => undefined);
