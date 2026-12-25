@@ -12,8 +12,7 @@
 # Skrip ini melaporkan apa adanya, dan TIDAK menyentuh kriteria/ambang validasi:
 #   1. job `intraday-collect` sudah SUCCESS hari ini? (hari kerja)
 #   2. `intraday_signals` punya baris untuk tanggal bursa terakhir?
-#      Bursa libur dibedakan dari kegagalan: kalau job pasar lain (screener-scan) juga
-#      tidak jalan hari ini, kemungkinan besar libur - dicatat sebagai catatan, bukan masalah.
+#      Hari bursa ditentukan kalender IDX, bukan status job pasar lain.
 #   3. Progres gerbang: hari bursa terkumpul SETELAH freeze vs yang diwajibkan.
 #
 # TIDAK me-restart apa pun dan TIDAK mengubah data. Kalau SAHAMLENS_ALERT_WEBHOOK diisi,
@@ -39,8 +38,11 @@ fi
 q() { psql "$DB_URL" -tAq -c "$1" 2>/dev/null | tr -d '[:space:]'; }
 
 today="$(TZ=Asia/Jakarta date +%F)"
-dow="$(TZ=Asia/Jakarta date +%u)"   # 1=Senin .. 7=Minggu
 jam="$(TZ=Asia/Jakarta date +%H)"
+if ! market_day="$(node "$APP_DIR/scripts/idx-watchdog-calendar.mjs" "$today")"; then
+  echo "intraday-watchdog: kalender bursa tidak tersedia, pemeriksaan dibatalkan" >&2
+  exit 2
+fi
 # Timer pengawas jalan 18:30 WIB, sesudah collect 17:30 WIB. Pemeriksaan "hari ini" sengaja
 # tidak dijalankan sebelum 18:00 supaya pemanggilan manual pagi/siang tidak memunculkan
 # alarm palsu untuk job yang memang belum jadwalnya.
@@ -48,36 +50,37 @@ after_close=1
 [ "$jam" -lt 18 ] && after_close=0
 
 # --- 1. job collect hari ini -----------------------------------------------------------------
-if [ "$dow" -le 5 ] && [ "$after_close" = "1" ]; then
+if [ "$market_day" = "open" ] && [ "$after_close" = "1" ]; then
   # Timer pengawas jalan 18:30 WIB, sesudah collect 17:30 WIB. Pemeriksaan ini sengaja
   # tidak dijalankan sebelum 18:00 supaya pemanggilan manual pagi/siang tidak memunculkan
   # alarm palsu untuk job yang memang belum jadwalnya.
-  collect_ok="$(q "select count(*) from job_run_log where job_name = 'intraday-collect' and status = 'SUCCESS' and (started_at at time zone 'Asia/Jakarta')::date = date '${today}'")"
+  if ! collect_ok="$(q "select count(*) from job_run_log where job_name = 'intraday-collect' and status = 'SUCCESS' and (started_at at time zone 'Asia/Jakarta')::date = date '${today}'")"; then
+    echo "intraday-watchdog: query job gagal - pemeriksaan dibatalkan" >&2; exit 2
+  fi
   if [ "${collect_ok:-0}" = "0" ]; then
     problem "job intraday-collect belum SUCCESS untuk ${today} - bar hari ini tidak terkumpul"
   else
     note "job intraday-collect SUCCESS hari ini (${today})"
   fi
-elif [ "$dow" -le 5 ]; then
+elif [ "$market_day" = "open" ]; then
   note "sebelum 18:00 WIB - pemeriksaan job hari ini dilewati (jadwal collect 17:30)"
 fi
 
 # --- 2. baris data untuk tanggal bursa terakhir ----------------------------------------------
-last_day="$(q "select coalesce(max(trading_date)::text, 'kosong') from intraday_signals")"
-last_day_rows="$(q "select count(*) from intraday_signals where trading_date = (select max(trading_date) from intraday_signals)")"
-if [ "$dow" -le 5 ] && [ "$after_close" = "1" ] && [ "$last_day" != "$today" ]; then
-  other_ok="$(q "select count(*) from job_run_log where job_name = 'screener-scan' and status = 'SUCCESS' and (started_at at time zone 'Asia/Jakarta')::date = date '${today}'")"
-  if [ "${other_ok:-0}" != "0" ]; then
-    problem "bursa tampak buka (job pasar lain jalan hari ini) tetapi bar intraday terakhir masih ${last_day}"
-  else
-    note "bar intraday terakhir ${last_day}; job pasar lain juga belum jalan hari ini - kemungkinan libur bursa, bukan kegagalan"
-  fi
+if ! last_day="$(q "select coalesce(max(trading_date)::text, 'kosong') from intraday_signals")"; then
+  echo "intraday-watchdog: query tanggal bar gagal - pemeriksaan dibatalkan" >&2; exit 2
+fi
+if ! last_day_rows="$(q "select count(*) from intraday_signals where trading_date = (select max(trading_date) from intraday_signals)")"; then
+  echo "intraday-watchdog: query jumlah bar gagal - pemeriksaan dibatalkan" >&2; exit 2
+fi
+if [ "$market_day" = "open" ] && [ "$after_close" = "1" ] && [ "$last_day" != "$today" ]; then
+  problem "hari bursa ${today}, tetapi bar intraday terakhir masih ${last_day}"
 else
   note "bar intraday terakhir ${last_day} (${last_day_rows} baris)"
 fi
 
 # --- 3. progres gerbang hari OOS -------------------------------------------------------------
-progress="$(psql "$DB_URL" -tAq -F'|' -c "
+if ! progress="$(psql "$DB_URL" -tAq -F'|' -c "
   with p as (
     select freeze_timestamp,
            coalesce((acceptance_criteria ->> 'minOosTradingDays')::int, 0) as required
@@ -90,7 +93,9 @@ progress="$(psql "$DB_URL" -tAq -F'|' -c "
          to_char(p.freeze_timestamp at time zone 'Asia/Jakarta', 'YYYY-MM-DD')
     from p
     left join intraday_signals s on s.created_at > p.freeze_timestamp
-   group by p.required, p.freeze_timestamp" 2>/dev/null | head -1)"
+   group by p.required, p.freeze_timestamp" 2>/dev/null)"; then
+  echo "intraday-watchdog: query progres gagal - pemeriksaan dibatalkan" >&2; exit 2
+fi
 
 if [ -n "${progress:-}" ]; then
   have="$(echo "$progress" | cut -d'|' -f1)"
